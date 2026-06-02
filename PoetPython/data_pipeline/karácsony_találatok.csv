@@ -1,0 +1,1873 @@
+,Szerző,Műcím,Webcím,Szöveg,Évszázad,tisztitott_mucim,tisztitott_szoveg,tisztitott_mucim_es_szoveg,lemma_tokens,vectors,cos_sim
+4415,Földi János,"Maius, az Égi jegy szerént Kettős hava.",https://verskorpusz.elte-dh.hu/view.php?id=5447,"
+
+
+Kettős hóban vídámodván 
+
+Plánta, állat párral szép. 
+
+Párost tojik, párosodván, 
+
+Párost költ a' tollas nép. 
+
+Most palántot ültetgettes, 
+
+Kendert, lent vess, téglát vettes, 
+
+Rajzik a' méh, fogj rajat, 
+
+Sajtot nyomj, köpülj vajat. 
+
+",18.század,maius az égi jegy szerént kettős hava,kettős hóban vídámodván plánta állat párral szép párost tojik párosodván párost költ a tollas nép most palántot ültetgettes kendert lent vess téglát vettes rajzik a méh fogj rajat sajtot nyomj köpülj vajat,maius az égi jegy szerént kettős hava kettős hóban vídámodván plánta állat párral szép párost tojik párosodván párost költ a tollas nép most palántot ültetgettes kendert lent vess téglát vettes rajzik a méh fogj rajat sajtot nyomj köpülj vajat,"['maius', 'az', 'égi', 'jegy', 'szerént', 'kettős', 'hava', 'kettős', 'hó', 'vídámodván', 'plánta', 'állat', 'pár', 'szép', 'páros', 'tojik', 'párosodván', 'páros', 'költ', 'a', 'tollas', 'nép', 'most', 'palánt', 'ültetgettes', 'kender', 'lent', 'vess', 'tégla', 'vettes', 'rajzik', 'a', 'méh', 'fogj', 'raj', 'sajt', 'nyomj', 'köpül', 'vaj']","[-6.59219995e-02  1.25870928e-01  2.73910522e-01  5.18936627e-02
+ -1.02332100e-01 -4.19120312e-01  4.29555923e-02  7.17390835e-01
+ -2.89124966e-01 -7.11762756e-02 -2.14948356e-02 -2.16085896e-01
+  3.35940979e-02  4.55975354e-01  1.46878138e-01 -1.42153278e-01
+  4.43251580e-01 -2.13092878e-01 -3.83023739e-01 -6.67560816e-01
+  1.16695806e-01  2.96459675e-01  3.88745278e-01 -3.66950363e-01
+  2.17879675e-02  2.44866852e-02 -3.61657411e-01 -3.56253646e-02
+ -4.77569625e-02  1.59355044e-01  1.49980992e-01 -8.63005146e-02
+ -4.51665837e-04 -2.96694815e-01 -4.67979223e-01  3.34787279e-01
+  3.00701201e-01 -2.25882187e-01 -1.92836151e-02 -6.10187054e-01
+  5.75200543e-02 -3.30700397e-01 -1.67783320e-01  1.66470125e-01
+  3.29911441e-01 -1.76421717e-01 -1.35417625e-01 -1.31011456e-01
+  1.39875844e-01  1.93394452e-01  2.26729400e-02 -2.44390219e-01
+ -6.37390167e-02 -1.34386435e-01 -2.22254753e-01 -1.49000585e-01
+  1.20311528e-01 -2.22047925e-01 -3.68420005e-01  1.47148371e-01
+  1.94886163e-01 -1.03919998e-01  3.22357535e-01 -5.97848147e-02
+ -1.99037448e-01  4.83711392e-01  7.21040443e-02  1.00155555e-01
+ -5.85842013e-01  2.93034077e-01 -6.02119043e-02  2.10375711e-01
+  1.06781773e-01 -3.08301598e-01  5.44994652e-01  1.40316948e-01
+  3.89596075e-01  7.13761672e-02 -5.75276017e-01  1.48027390e-01
+ -2.01480821e-01  8.50434303e-02 -6.69952929e-01  4.64594483e-01
+ -1.23549476e-01  2.09786192e-01 -5.54007329e-02  3.19453865e-01
+  1.69710293e-01 -4.49533248e-03  2.67407030e-01  8.27483758e-02
+  9.94232669e-02  1.81509666e-02  9.08138573e-01  3.95902991e-01
+  2.14382753e-01 -2.77867675e-01 -1.02908835e-01  3.47983465e-02]",0.9092942
+2992,Csokonai Vitéz Mihály,Ének a tavaszhoz,https://verskorpusz.elte-dh.hu/view.php?id=6388,"
+
+
+Jer, kies tavasz! bocsássál 
+
+Éltető lehelletet, 
+
+Hogy kihalt mezőnkbe lássál 
+
+Újra vídám életet. 
+
+Száz zefir köszönti csókkal 
+
+Rózsaszínű lábadat, 
+
+A kiomlott nárcisokkal 
+
+Bársonyozván útadat. 
+
+Száz dryás mond a hegyekbe 
+
+Néked áldó éneket, 
+
+Hármas ekhó zeng ezekbe 
+
+Innepedre verseket. 
+
+Nyájasabb etéziákkal 
+
+Nyílik a nap reggele, 
+
+Tőlti édes balzsamával 
+
+Szűz virágidat tele. 
+
+Zengedeznek énekelve 
+
+Pándion leányai, 
+
+Rajta víg örömbe telve 
+
+Zúgnak a fák gallyai. 
+
+Sok szerelmest kis nyilával 
+
+Vérez a Vénus fia: 
+
+Érzi ezt hív Dafnisával 
+
+A mosolygó Lídia. 
+
+",19. század,ének a tavaszhoz,jer kies tavasz bocsássál éltető lehelletet hogy kihalt mezőnkbe lássál újra vídám életet száz zefir köszönti csókkal rózsaszínű lábadat a kiomlott nárcisokkal bársonyozván útadat száz dryás mond a hegyekbe néked áldó éneket hármas ekhó zeng ezekbe innepedre verseket nyájasabb etéziákkal nyílik a nap reggele tőlti édes balzsamával szűz virágidat tele zengedeznek énekelve pándion leányai rajta víg örömbe telve zúgnak a fák gallyai sok szerelmest kis nyilával vérez a vénus fia érzi ezt hív dafnisával a mosolygó lídia,ének a tavaszhoz jer kies tavasz bocsássál éltető lehelletet hogy kihalt mezőnkbe lássál újra vídám életet száz zefir köszönti csókkal rózsaszínű lábadat a kiomlott nárcisokkal bársonyozván útadat száz dryás mond a hegyekbe néked áldó éneket hármas ekhó zeng ezekbe innepedre verseket nyájasabb etéziákkal nyílik a nap reggele tőlti édes balzsamával szűz virágidat tele zengedeznek énekelve pándion leányai rajta víg örömbe telve zúgnak a fák gallyai sok szerelmest kis nyilával vérez a vénus fia érzi ezt hív dafnisával a mosolygó lídia,"['ének', 'a', 'tavasz', 'jer', 'kies', 'tavasz', 'bocsássál', 'éltető', 'lehellet', 'hogy', 'kihalt', 'mezőnk', 'lássál', 'újra', 'vídám', 'élet', 'száz', 'zefir', 'köszönti', 'csók', 'rózsaszínű', 'láb', 'a', 'kiomlott', 'nárcis', 'bársonyozván', 'úta', 'száz', 'dryás', 'mond', 'a', 'hegy', 'néki', 'áldó', 'ének', 'hármas', 'ekhó', 'zeng', 'ez', 'inneped', 'vers', 'nyájas', 'etézia', 'nyílik', 'a', 'nap', 'reggel', 'tőlti', 'édes', 'balzsama', 'szűz', 'virágidat', 'tele', 'zengedez', 'énekelve', 'pándion', 'leány', 'rajta', 'víg', 'öröm', 'telve', 'zúg', 'a', 'fa', 'gally', 'sok', 'szerelmes', 'kis', 'nyila', 'vérez', 'a', 'vénus', 'fia', 'érez', 'ez', 'hív', 'dafnisa', 'a', 'mosolygó', 'lídia']","[-0.08656977  0.07624803  0.42298135  0.03933916 -0.23240888 -0.35810384
+  0.02398689  0.79164374 -0.28649637  0.15806097  0.0361241  -0.20378001
+ -0.01186185  0.47530547  0.12953964  0.02098674  0.5823832  -0.30766934
+ -0.5523856  -1.2418526   0.0330352   0.45474392  0.4743711  -0.6110857
+ -0.09192838  0.1935163  -0.36544377 -0.10913992  0.03814948  0.4031875
+  0.14551918 -0.06414342  0.16209774 -0.47317743 -0.8778518   0.22303776
+  0.40036073 -0.37935665 -0.3073527  -0.74275815  0.08655925 -0.5938119
+ -0.34658286  0.2849818   0.4812129  -0.39412418  0.05674944 -0.2262657
+  0.12035172  0.35536608  0.00809031 -0.19181433 -0.13548931 -0.20776562
+ -0.38849565 -0.2512923  -0.04680569 -0.45901147 -0.5691465  -0.0807841
+  0.3817433  -0.08596049  0.46713147  0.09581129 -0.19539632  0.513013
+  0.14493804  0.26413345 -0.95120066  0.44683227 -0.00333339  0.22498012
+  0.08670889 -0.42545938  0.76633954  0.18742496  0.6576904   0.04680648
+ -1.1311102   0.2397786  -0.18576637  0.08063655 -0.87550765  0.5268357
+ -0.07934886  0.30815572  0.02449582  0.39901304  0.267379    0.08990986
+  0.60719985  0.23014903  0.10816159  0.24558575  1.3641124   0.66479385
+  0.1920449  -0.07055314 -0.09221957  0.13477397]",0.9069892
+5293,Juhász Gyula,(Csodaszép...),https://verskorpusz.elte-dh.hu/view.php?id=9690,"
+
+
+Csodaszép május elsejéről 
+
+Daloltál egykor Heine... 
+
+",20. század,csodaszép,csodaszép május elsejéről daloltál egykor heine,csodaszép csodaszép május elsejéről daloltál egykor heine,"['csodaszép', 'csodaszép', 'május', 'elsej', 'daloltál', 'egykor', 'heine']","[-8.06776658e-02  7.60691836e-02  1.40364513e-01  1.18744276e-01
+ -9.07316953e-02 -2.97332436e-01 -4.41029258e-02  4.04646724e-01
+ -2.10007071e-01  4.95271049e-02 -3.81151326e-02 -1.76088348e-01
+ -5.39939888e-02  2.78063893e-01  5.02457693e-02 -4.39395290e-03
+  3.09855938e-01 -4.80619110e-02 -1.19357884e-01 -5.37169874e-01
+  8.86579789e-03  1.54775932e-01  3.48143369e-01 -2.69207180e-01
+ -8.57644007e-02  5.49705625e-02 -2.01687962e-01 -7.33655840e-02
+ -1.22692911e-02  1.50525808e-01  1.53467014e-01  2.91558709e-02
+  7.58905476e-03 -3.63094270e-01 -2.85935938e-01  1.42719215e-02
+  1.02708325e-01 -1.74320966e-01  1.14921173e-02 -1.87288120e-01
+  1.56542897e-01 -2.61867791e-01 -1.71788469e-01  2.06966370e-01
+  1.55098185e-01 -1.16383694e-01  9.17936787e-02 -1.73083618e-01
+  1.10190816e-01  1.10284999e-01  6.46950528e-02 -1.20627619e-01
+ -1.27029896e-01 -1.49626862e-02 -1.30822822e-01  3.18665843e-04
+ -1.00317873e-01 -2.88527995e-01 -2.63627350e-01 -1.62981108e-01
+  1.24662586e-01 -8.10902864e-02  1.68166891e-01 -1.04412260e-02
+ -2.21235633e-01  3.62497479e-01  1.30925119e-01  1.12209050e-02
+ -3.40748578e-01  2.22939968e-01 -2.69631706e-02  7.00155050e-02
+  2.08937153e-01 -1.39700934e-01  2.80291706e-01  9.08107907e-02
+  3.24395984e-01  1.52789801e-01 -5.42753875e-01  3.95960845e-02
+ -8.51216093e-02  3.63820978e-02 -4.16519463e-01  2.44367614e-01
+ -4.60464275e-03  1.50017396e-01  8.01533014e-02  1.09915845e-01
+  8.24359879e-02 -1.03637353e-01  3.17407310e-01  2.83759329e-02
+  2.38608848e-02  5.97562976e-02  4.47960436e-01  3.89270812e-01
+  1.96685269e-01 -1.30218163e-01 -1.90487131e-01 -6.04014732e-02]",0.9055644
+460,Ady Endre,DÚS LOVAG NÁSZA,https://verskorpusz.elte-dh.hu/view.php?id=1321,"
+
+
+Szűz asszonyok: friss telivérek 
+
+S tüzes fiúk bilincsbe verve 
+
+Állnak. 
+
+Ez: halvány Dúsnak nászi terme. 
+
+
+
+Jön Dús lovag az asszonyával: 
+
+Virágosak, vánnyadtak, vének. 
+
+Fölbúg 
+
+Szerelmesen, búsan az ének. 
+
+
+
+Virágos ágy, csalóka tükrök, 
+
+Nehéz parfüm. A fény fölissza 
+
+Csókjuk 
+
+És százszorosan szórja vissza. 
+
+
+
+Bilincses ifjak, friss leányok 
+
+Állnak, várnak, tűrnek, figyelnek, 
+
+Sírnak 
+
+És nászdalokat énekelnek. 
+
+",20. század,dús lovag násza,szűz asszonyok friss telivérek s tüzes fiúk bilincsbe verve állnak ez halvány dúsnak nászi terme jön dús lovag az asszonyával virágosak vánnyadtak vének fölbúg szerelmesen búsan az ének virágos ágy csalóka tükrök nehéz parfüm a fény fölissza csókjuk és százszorosan szórja vissza bilincses ifjak friss leányok állnak várnak tűrnek figyelnek sírnak és nászdalokat énekelnek,dús lovag násza szűz asszonyok friss telivérek s tüzes fiúk bilincsbe verve állnak ez halvány dúsnak nászi terme jön dús lovag az asszonyával virágosak vánnyadtak vének fölbúg szerelmesen búsan az ének virágos ágy csalóka tükrök nehéz parfüm a fény fölissza csókjuk és százszorosan szórja vissza bilincses ifjak friss leányok állnak várnak tűrnek figyelnek sírnak és nászdalokat énekelnek,"['dús', 'lovag', 'nász', 'szűz', 'asszony', 'friss', 'telivér', 's', 'tüzes', 'fiú', 'bilincs', 'verve', 'áll', 'ez', 'halvány', 'dús', 'nászi', 'terem', 'jön', 'dús', 'lovag', 'az', 'asszony', 'virágos', 'vánnyad', 've', 'fölbúg', 'szerelmes', 'bús', 'az', 'ének', 'virágos', 'ágy', 'csalóka', 'tükör', 'nehéz', 'parfüm', 'a', 'fény', 'fölissza', 'csók', 'és', 'százszoros', 'szór', 'vissza', 'bilincses', 'ifjú', 'friss', 'leány', 'áll', 'vár', 'tűr', 'figyel', 'sír', 'és', 'nászdal', 'énekel']","[ 0.07844912  0.08244435  0.5314376   0.16003647 -0.09835931 -0.59408975
+  0.13868566  1.1239566  -0.5089127   0.05655028  0.04516438 -0.17406228
+  0.22754626  0.46131253  0.49034625 -0.02020977  0.82314134 -0.24274054
+ -0.6586918  -1.2871178   0.04572971  0.58953476  0.5103982  -0.7766237
+ -0.16429542  0.17331932 -0.28460792 -0.06720877 -0.08551604  0.3454545
+  0.13582782 -0.4012727   0.07384429 -0.4580857  -0.68353975  0.47442174
+  0.47240302 -0.45530897 -0.15867549 -0.7214897   0.16444263 -0.5448361
+ -0.23390648  0.13690054  0.77480227 -0.3325346  -0.17863886 -0.21043207
+ -0.0191106   0.30171758  0.00380401 -0.25440398 -0.08995111 -0.16949071
+ -0.5298814  -0.18842877  0.10176876 -0.47690326 -0.8159031   0.24936399
+  0.33852506  0.06168101  0.34648588  0.05563782 -0.24715817  0.68928224
+  0.09819141  0.24887346 -0.8667118   0.3641201  -0.01512288  0.1751524
+  0.2875886  -0.5196595   0.78215456 -0.07875077  0.5556027  -0.02436464
+ -1.3147427   0.18555024 -0.42523593  0.24466117 -1.1934421   0.54508007
+ -0.32014695  0.24575998 -0.12481559  0.31395215  0.29118335 -0.00716548
+  0.44034907  0.15661073  0.09200542  0.25670728  1.4849588   0.56438047
+  0.3973617  -0.3021696  -0.11415278  0.07267333]",0.9031886
+5532,Juhász Gyula,"Annáról, messziről",https://verskorpusz.elte-dh.hu/view.php?id=8655,"
+
+
+Kis falvakon és nagy pusztákon át 
+
+A város küld felém víg harsonát. 
+
+Víg harsonát és vad nászindulót, 
+
+Ma még, szívem, ma még, elindulok! 
+
+
+
+Ragyogva várnak messze körutak, 
+
+Kongó terek, zengő szökőkutak. 
+
+Ott tündököl száz arany kirakat 
+
+Egekbe néző erkélyek alatt. 
+
+
+
+S a kirakatok előtt Anna jár, 
+
+Ó, boldog, fényes, selymes annabál. 
+
+Fiatal arcán új tavasz ragyog, 
+
+Mely engemet örökre elhagyott. 
+
+
+
+Fiatal teste vígan megfeszül, 
+
+Akit imádtam reménytelenül, 
+
+Fiatal ajkán új mosoly nevet: 
+
+Felétek új, boldog sihederek! 
+
+",20. század,annáról messziről,kis falvakon és nagy pusztákon át a város küld felém víg harsonát víg harsonát és vad nászindulót ma még szívem ma még elindulok ragyogva várnak messze körutak kongó terek zengő szökőkutak ott tündököl száz arany kirakat egekbe néző erkélyek alatt s a kirakatok előtt anna jár ó boldog fényes selymes annabál fiatal arcán új tavasz ragyog mely engemet örökre elhagyott fiatal teste vígan megfeszül akit imádtam reménytelenül fiatal ajkán új mosoly nevet felétek új boldog sihederek,annáról messziről kis falvakon és nagy pusztákon át a város küld felém víg harsonát víg harsonát és vad nászindulót ma még szívem ma még elindulok ragyogva várnak messze körutak kongó terek zengő szökőkutak ott tündököl száz arany kirakat egekbe néző erkélyek alatt s a kirakatok előtt anna jár ó boldog fényes selymes annabál fiatal arcán új tavasz ragyog mely engemet örökre elhagyott fiatal teste vígan megfeszül akit imádtam reménytelenül fiatal ajkán új mosoly nevet felétek új boldog sihederek,"['anna', 'messziről', 'kis', 'falv', 'és', 'nagy', 'puszta', 'át', 'a', 'város', 'küld', 'feléje', 'víg', 'harsona', 'víg', 'harsona', 'és', 'vad', 'nászinduló', 'ma', 'még', 'szív', 'ma', 'még', 'elindul', 'ragyogva', 'vár', 'messze', 'körutak', 'kongó', 'tér', 'zengő', 'szökőkút', 'ott', 'tündököl', 'száz', 'arany', 'kirakat', 'eg', 'néző', 'erkély', 'alatt', 's', 'a', 'kirakat', 'előtt', 'anna', 'jár', 'ó', 'boldog', 'fényes', 'selymes', 'annabál', 'fiatal', 'arc', 'új', 'tavasz', 'ragyog', 'mely', 'én', 'örökre', 'elhagyott', 'fiatal', 'test', 'víg', 'megfeszül', 'aki', 'imád', 'reménytelen', 'fiatal', 'ajak', 'új', 'mosoly', 'név', 'felétek', 'új', 'boldog', 'siheder']","[-0.19280946  0.12639351  0.5066687   0.07929447 -0.06377713 -0.5218481
+  0.06114675  1.1672028  -0.45633024  0.0833938  -0.08122597 -0.26490346
+  0.13586682  0.6683093   0.15349746 -0.07466081  0.80211836 -0.08593731
+ -0.8081558  -1.2650814   0.02138379  0.5893291   0.86129534 -0.6220736
+  0.01869924  0.0923127  -0.4910068  -0.0989251  -0.24536648  0.22760364
+  0.19082609 -0.2415437   0.1164785  -0.44583863 -0.7563161   0.42737862
+  0.3661905  -0.5605536  -0.16274427 -0.7459141   0.10919856 -0.43217856
+ -0.3434299   0.40865752  0.59195423 -0.37340283  0.09145837 -0.4347062
+  0.15894933  0.3359208   0.11129324 -0.47638342 -0.17409593 -0.3156811
+ -0.28309157 -0.2400678   0.06447104 -0.33964786 -0.8219101   0.14913362
+  0.5107596  -0.1726066   0.46694353 -0.08698127 -0.4200619   0.8684372
+  0.00219986  0.17923124 -0.9747485   0.54073596 -0.14172302  0.18533358
+  0.30305803 -0.45311365  0.77956903  0.18635017  0.78333014  0.13498364
+ -1.3067968   0.310516   -0.31688255  0.2690954  -1.211442    0.61805314
+ -0.33881468  0.5021674   0.02282198  0.27058324  0.41588554  0.11229912
+  0.68350583  0.13987605  0.11267872  0.25525916  1.2257785   0.68774986
+  0.25974506  0.01852914 -0.05663444  0.05893233]",0.902199
+6252,Juhász Gyula,Öreg hotel...,https://verskorpusz.elte-dh.hu/view.php?id=9524,"
+
+
+Öreg hotel, vén, sárga ház 
+
+A kurta utca sarkán, 
+
+Száz emlékem benned tanyáz, 
+
+Rozoga ház, nagy sárga ház 
+
+És minden emlék halvány. 
+
+
+
+És minden emlék szomorú, 
+
+Didergős őszi esték, 
+
+Kenyértelen, bús lomha dél, 
+
+Fáradt inak, vánnyadt kedély, - 
+
+Szürkéllő ódon emlék. 
+
+
+
+Sárgálló őszi délután, 
+
+Nagy tűzfalak magánya, 
+
+Utolsó vers, végső garas, 
+
+Elérhetetlen, bús, magas, 
+
+Letört, nagyálmú pálya. 
+
+
+
+Revolver, őszi borulás, 
+
+Kifáradt, barna árnyak, 
+
+Egy asszony, aki nem szeret, 
+
+Egy éj, mikor már nem leszek, 
+
+Tűnt arcok sírva várnak! 
+
+
+
+Öreg hotel, vén sárga ház, 
+
+Te vádas, árnyas emlék, 
+
+Lelkem ma újra babonás, 
+
+Öreg hotel, nagy sárga ház, 
+
+Rám vár tűnt őszi estéd! 
+
+",20. század,öreg hotel,öreg hotel vén sárga ház a kurta utca sarkán száz emlékem benned tanyáz rozoga ház nagy sárga ház és minden emlék halvány és minden emlék szomorú didergős őszi esték kenyértelen bús lomha dél fáradt inak vánnyadt kedély szürkéllő ódon emlék sárgálló őszi délután nagy tűzfalak magánya utolsó vers végső garas elérhetetlen bús magas letört nagyálmú pálya revolver őszi borulás kifáradt barna árnyak egy asszony aki nem szeret egy éj mikor már nem leszek tűnt arcok sírva várnak öreg hotel vén sárga ház te vádas árnyas emlék lelkem ma újra babonás öreg hotel nagy sárga ház rám vár tűnt őszi estéd,öreg hotel öreg hotel vén sárga ház a kurta utca sarkán száz emlékem benned tanyáz rozoga ház nagy sárga ház és minden emlék halvány és minden emlék szomorú didergős őszi esték kenyértelen bús lomha dél fáradt inak vánnyadt kedély szürkéllő ódon emlék sárgálló őszi délután nagy tűzfalak magánya utolsó vers végső garas elérhetetlen bús magas letört nagyálmú pálya revolver őszi borulás kifáradt barna árnyak egy asszony aki nem szeret egy éj mikor már nem leszek tűnt arcok sírva várnak öreg hotel vén sárga ház te vádas árnyas emlék lelkem ma újra babonás öreg hotel nagy sárga ház rám vár tűnt őszi estéd,"['öreg', 'hotel', 'öreg', 'hotel', 'vén', 'sárga', 'ház', 'a', 'kurta', 'utca', 'sarok', 'száz', 'emlék', 'benne', 'tanyáz', 'rozoga', 'ház', 'nagy', 'sárga', 'ház', 'és', 'minden', 'emlék', 'halvány', 'és', 'minden', 'emlék', 'szomorú', 'didergős', 'őszi', 'este', 'kenyértelen', 'bús', 'lomha', 'dél', 'fáradt', 'i', 'vánnyadt', 'kedély', 'szürkéllő', 'ódon', 'emlék', 'sárgálló', 'őszi', 'délután', 'nagy', 'tűzfal', 'magány', 'utolsó', 'vers', 'végső', 'garas', 'elérhetetlen', 'bús', 'magas', 'letört', 'nagyálmú', 'pálya', 'revolver', 'őszi', 'borulás', 'kifárad', 'barna', 'árny', 'egy', 'asszony', 'aki', 'nem', 'szeret', 'egy', 'éj', 'mikor', 'már', 'nem', 'lesz', 'tűnt', 'arc', 'sírva', 'vár', 'öreg', 'hotel', 'vén', 'sárga', 'ház', 'te', 'vádas', 'árnyas', 'emlék', 'lélek', 'ma', 'újra', 'babonás', 'öreg', 'hotel', 'nagy', 'sárga', 'ház', 'rá', 'vár', 'tűnik', 'őszi', 'estéd']","[ 0.21283744  0.09180092  0.5336962   0.10641106 -0.34065834 -0.60416746
+  0.1575911   1.0469161  -0.38744575 -0.01810981  0.1329415  -0.21024308
+  0.09461417  0.5935874   0.36095917 -0.03487967  0.9249644   0.20139167
+ -0.8416069  -1.2423948   0.01427016  0.67821836  0.7613684  -0.83766985
+ -0.12914695  0.16921514 -0.43923697 -0.18216033 -0.11415808  0.21870548
+  0.10994015 -0.271242    0.08329684 -0.53147626 -0.60700274  0.5266114
+  0.31488937 -0.3522045  -0.29248437 -0.82492894 -0.02668956 -0.41253635
+ -0.00945868  0.34535134  0.5371789  -0.2894105  -0.22572422 -0.37464756
+  0.19608542  0.3168951   0.2088537  -0.48054004 -0.06247143 -0.22319824
+ -0.44476286 -0.42876753  0.17403245 -0.41904077 -0.67048734  0.24341881
+  0.4721044   0.00510763  0.31463882  0.17567982 -0.35470155  0.9028874
+ -0.14791618  0.39241615 -1.0984592   0.41743836 -0.05816488  0.26001164
+  0.22685929 -0.47876668  0.73484504 -0.00264433  0.734554   -0.02447015
+ -1.2914746   0.17535236 -0.67009443  0.06745216 -1.1624622   0.5541354
+ -0.2338332   0.45199838 -0.06207738  0.2913337   0.3218683   0.16222315
+  0.4617954   0.01593933  0.02743773  0.16003057  1.4332292   0.52861947
+  0.32327628 -0.2629855  -0.25317615 -0.05837933]",0.90080047
+4299,Faludi Ferenc,SZENT IMRE HERCZEGRÜL,https://verskorpusz.elte-dh.hu/view.php?id=2520,"
+
+
+Magasztaló szent versekkel 
+
+Dicsőitsük az eget, 
+
+És üdvezlő énekekkel 
+
+Szüz szent Imre herczeget: 
+
+
+
+Nemzetünknek buzgó népe 
+
+( Most érkezik kincsetek, 
+
+A herczegek példás képe:) 
+
+Zöld ágokat hintsetek. 
+
+
+
+Szent Imre jön, ki éltében 
+
+Eskütt szüz és angyal vólt, 
+
+Házassága kötelében 
+
+Szüz társával szüzen hólt. 
+
+
+
+Erdő mező virágozzon, 
+
+Rózsák emelkedjetek, 
+
+Sziget, liget illatozzon, 
+
+Liliomok, keljetek! 
+
+
+
+Szent herczeg jön; hangos szókkal 
+
+Tornyok, harangozzatok, 
+
+Sugár álgyuk, taraczkokkal 
+
+Öröm - uj - hirt adjatok. 
+
+
+
+Keresztünkkel, villogjatok 
+
+Országunknak hegyei, 
+
+És vigabban induljatok 
+
+Négy czimeres vizei. 
+
+
+
+Szent herczeg jön: szent testének 
+
+Térdet, fejet hajtsatok. 
+
+Az ő nagy megszerzőjének 
+
+Örök hálát mondjatok. 
+
+
+
+Áldjuk Istent nagy szentében! 
+
+Hivek, könyörögjetek: 
+
+Óltalmában, érdemében 
+
+Hogy részesek legyetek. 
+
+",18.század,szent imre herczegrül,magasztaló szent versekkel dicsőitsük az eget és üdvezlő énekekkel szüz szent imre herczeget nemzetünknek buzgó népe most érkezik kincsetek a herczegek példás képe zöld ágokat hintsetek szent imre jön ki éltében eskütt szüz és angyal vólt házassága kötelében szüz társával szüzen hólt erdő mező virágozzon rózsák emelkedjetek sziget liget illatozzon liliomok keljetek szent herczeg jön hangos szókkal tornyok harangozzatok sugár álgyuk taraczkokkal öröm uj hirt adjatok keresztünkkel villogjatok országunknak hegyei és vigabban induljatok négy czimeres vizei szent herczeg jön szent testének térdet fejet hajtsatok az ő nagy megszerzőjének örök hálát mondjatok áldjuk istent nagy szentében hivek könyörögjetek óltalmában érdemében hogy részesek legyetek,szent imre herczegrül magasztaló szent versekkel dicsőitsük az eget és üdvezlő énekekkel szüz szent imre herczeget nemzetünknek buzgó népe most érkezik kincsetek a herczegek példás képe zöld ágokat hintsetek szent imre jön ki éltében eskütt szüz és angyal vólt házassága kötelében szüz társával szüzen hólt erdő mező virágozzon rózsák emelkedjetek sziget liget illatozzon liliomok keljetek szent herczeg jön hangos szókkal tornyok harangozzatok sugár álgyuk taraczkokkal öröm uj hirt adjatok keresztünkkel villogjatok országunknak hegyei és vigabban induljatok négy czimeres vizei szent herczeg jön szent testének térdet fejet hajtsatok az ő nagy megszerzőjének örök hálát mondjatok áldjuk istent nagy szentében hivek könyörögjetek óltalmában érdemében hogy részesek legyetek,"['szent', 'i', 'herczegrül', 'magasztaló', 'szent', 'vers', 'dicsőit', 'az', 'ég', 'és', 'üdvezlő', 'ének', 'szüz', 'szent', 'im', 'herczeg', 'nemzetünk', 'buzgó', 'nép', 'most', 'érkezik', 'kincset', 'a', 'herczeg', 'példás', 'kép', 'zöld', 'ág', 'hintset', 'szent', 'im', 'jön', 'ki', 'élt', 'eskütt', 'szüz', 'és', 'angyal', 'vólt', 'házasság', 'kötel', 'szüz', 'társ', 'szüzen', 'hólt', 'erdő', 'mező', 'virágoz', 'rózsa', 'emelked', 'sziget', 'liget', 'illatozik', 'liliom', 'kel', 'szent', 'herczeg', 'jön', 'hangos', 'szó', 'torny', 'harangozza', 'sugár', 'álgyuk', 'taraczk', 'öröm', 'uj', 'hirt', 'ad', 'keresztü', 'villogjaik', 'ország', 'hegy', 'és', 'viga', 'induljat', 'négy', 'czimeres', 'víz', 'szent', 'herczeg', 'jön', 'szent', 'test', 'térd', 'fej', 'hajtsa', 'az', 'ő', 'nagy', 'megszerző', 'örök', 'hála', 'mondjat', 'áld', 'isten', 'nagy', 'szente', 'hiv', 'könyörögjet', 'óltalm', 'érdem', 'hogy', 'részes', 'legyetek']","[-2.85886288e-01  1.79339603e-01  3.52426827e-01  2.51791775e-01
+ -6.78652972e-02 -4.90404606e-01  6.83189631e-02  9.46995258e-01
+ -4.94747758e-01 -1.08845420e-01 -1.50035039e-01 -4.96335298e-01
+  1.82146505e-01  4.21221673e-01  1.69938132e-01 -1.40569672e-01
+  5.42556822e-01 -2.00302511e-01 -2.94150084e-01 -8.63182843e-01
+  1.03783458e-02  3.37876558e-01  3.65926832e-01 -3.66640210e-01
+  5.22609837e-02 -6.70341104e-02 -5.29936254e-01 -2.40855485e-01
+ -1.39883265e-01  2.69853801e-01  3.04004818e-01 -1.66266426e-01
+  1.06105879e-01 -3.86684299e-01 -6.35247231e-01  6.03335559e-01
+  4.29628223e-01 -1.72197729e-01 -1.00719724e-02 -5.78608871e-01
+  3.59516591e-01 -6.78627312e-01 -4.69433606e-01  9.24551859e-02
+  4.42638665e-01 -3.41741085e-01 -3.66626233e-02 -3.87124240e-01
+  2.02244908e-01  2.38259166e-01  1.81143194e-01 -3.83254886e-01
+ -4.88266386e-02 -2.87813395e-01 -2.65180200e-01 -1.41354442e-01
+  9.96000990e-02 -4.72669393e-01 -5.52011847e-01 -8.30288231e-03
+  1.76115304e-01  1.62597802e-02  3.96187603e-01 -2.23821640e-01
+ -5.38067758e-01  8.15756202e-01  4.70520034e-02  9.94054526e-02
+ -7.98205197e-01  4.02198136e-01 -4.56143394e-02  1.96859926e-01
+  2.01524138e-01 -1.23257861e-01  8.05999458e-01  1.47564068e-01
+  5.39362952e-02  1.30508840e-01 -8.11826527e-01  4.12779748e-01
+ -3.17076087e-01 -4.40270960e-04 -9.99500751e-01  6.46135807e-01
+ -2.99801141e-01  1.48442715e-01 -4.06833887e-02  2.22004518e-01
+  3.56744677e-01 -2.43836716e-02  2.87111670e-01  2.47825459e-01
+  3.70605826e-01  2.76814222e-01  1.17341030e+00  4.77760106e-01
+  3.63850474e-01 -1.20605916e-01 -3.70049208e-01  1.06642477e-01]",0.89883465
+11955,Tóth Árpád,"Ó, LANKADÓ BŰBÁJÚ ALKONYOK...",https://verskorpusz.elte-dh.hu/view.php?id=445,"
+
+
+Ó, lankadó bűbájú alkonyok, 
+
+Fáradt természet méla esti csendje, 
+
+Arany sugárral ázó langy homok, 
+
+Oldalt hajló kalászok... rendje... 
+
+",20. század,ó lankadó bűbájú alkonyok,ó lankadó bűbájú alkonyok fáradt természet méla esti csendje arany sugárral ázó langy homok oldalt hajló kalászok rendje,ó lankadó bűbájú alkonyok ó lankadó bűbájú alkonyok fáradt természet méla esti csendje arany sugárral ázó langy homok oldalt hajló kalászok rendje,"['ó', 'lankadó', 'bűbájú', 'alkony', 'ó', 'lankadó', 'bűbájú', 'alkony', 'fáradt', 'természet', 'méla', 'esti', 'csend', 'arany', 'sugár', 'ázó', 'langy', 'homok', 'oldal', 'hajló', 'kalász', 'rend']","[ 0.14917254  0.1122066   0.12246693  0.21265005 -0.19832925 -0.4095934
+  0.30349874  1.0657107  -0.16750288  0.25123787  0.1714161  -0.38089827
+  0.18822703  0.43814677  0.00716274 -0.0119783   1.0398974   0.14987193
+ -0.94164795 -1.1635736   0.06764317  0.45968798  0.56736445 -0.58355814
+  0.08376276 -0.1273884  -0.34630167 -0.27650315 -0.2068178   0.3011594
+  0.20722324 -0.27630684 -0.08638226 -0.48096505 -0.8108296   0.3579176
+  0.43432787 -0.41154614 -0.1017271  -0.6313509   0.17086159 -0.4991674
+ -0.25350276  0.35498103  0.3868183  -0.23719575 -0.13947259 -0.11342499
+  0.18576504  0.46387056 -0.09778398 -0.52599484  0.08630585 -0.06525861
+ -0.8278148   0.00766714  0.16215762 -0.35002607 -0.77536964  0.3832057
+  0.5589565   0.07573047  0.12634093 -0.0635299  -0.451923    0.6654403
+  0.0194655   0.28785878 -0.99862677  0.16511768 -0.13044392  0.11303998
+  0.48340538 -0.78143746  0.30079353  0.27547967  0.8651775   0.01163929
+ -1.1517123   0.22252521 -0.29941455 -0.09249184 -1.1125818   0.5861547
+ -0.0709557   0.46360216 -0.32194245  0.1468742   0.37023452 -0.04561016
+  0.06988404  0.13944112  0.03904231  0.37180325  1.2972788   0.47955707
+  0.6517469  -0.29187134 -0.3200243   0.0693311 ]",0.8984871
+6279,Juhász Gyula,Pécs,https://verskorpusz.elte-dh.hu/view.php?id=9674,"
+
+
+Nyájas Dunántúl szelíden ívellő 
+
+Áldott ölű hegyei koszorúzzák 
+
+A régi várost, melynek égbe zengő 
+
+Harangszava szent, magyar szomorúság. 
+
+
+
+A város régi, ó de örök ifjú 
+
+Remények gazdag lombjai borítják, 
+
+Öreg kapukból fiatal hit indul 
+
+És jobb jövőbe lelkendezve hírt ád. 
+
+
+
+Mecset smaragdja tör a mély azúrba, 
+
+Keresztje mellett félhold mélabúja: 
+
+Magyar, török megbékélt múltja int 
+
+
+
+S hol barna alkony bontja fátylait, 
+
+Virrasztva és vigyázva, várva vár 
+
+Víg virradást a bús ""magyar határ ..."" 
+
+",20. század,pécs,nyájas dunántúl szelíden ívellő áldott ölű hegyei koszorúzzák a régi várost melynek égbe zengő harangszava szent magyar szomorúság a város régi ó de örök ifjú remények gazdag lombjai borítják öreg kapukból fiatal hit indul és jobb jövőbe lelkendezve hírt ád mecset smaragdja tör a mély azúrba keresztje mellett félhold mélabúja magyar török megbékélt múltja int s hol barna alkony bontja fátylait virrasztva és vigyázva várva vár víg virradást a bús magyar határ,pécs nyájas dunántúl szelíden ívellő áldott ölű hegyei koszorúzzák a régi várost melynek égbe zengő harangszava szent magyar szomorúság a város régi ó de örök ifjú remények gazdag lombjai borítják öreg kapukból fiatal hit indul és jobb jövőbe lelkendezve hírt ád mecset smaragdja tör a mély azúrba keresztje mellett félhold mélabúja magyar török megbékélt múltja int s hol barna alkony bontja fátylait virrasztva és vigyázva várva vár víg virradást a bús magyar határ,"['pécs', 'nyájas', 'dunántúl', 'szelíd', 'ívellő', 'áldott', 'ölű', 'hegy', 'koszorúz', 'a', 'régi', 'város', 'mely', 'ég', 'zengő', 'harangszó', 'szent', 'magyar', 'szomorúság', 'a', 'város', 'régi', 'ó', 'de', 'örök', 'ifjú', 'remény', 'gazdag', 'lomb', 'borít', 'öreg', 'kapu', 'fiatal', 'hit', 'indul', 'és', 'jó', 'jövő', 'lelkendezve', 'hír', 'ád', 'mecset', 'smaragd', 'tör', 'a', 'mély', 'azúr', 'kereszt', 'mellett', 'félhold', 'mélabú', 'magyar', 'török', 'megbékél', 'múlt', 'int', 's', 'hol', 'barna', 'alkony', 'bont', 'fátyl', 'virrasztva', 'és', 'vigyázva', 'várva', 'vár', 'víg', 'virradás', 'a', 'bús', 'magyar', 'határ']","[-2.38774240e-01  2.23424673e-01  3.91674757e-01  1.22422047e-01
+  1.06138311e-01 -4.82847959e-01  1.81935832e-01  1.15543139e+00
+ -3.55502963e-01 -1.95652902e-01  1.87497754e-02 -3.38316679e-01
+  4.09737468e-01  7.47685134e-01  2.82837033e-01 -2.22686395e-01
+  9.60732639e-01 -7.47902393e-02 -7.32951462e-01 -1.26361346e+00
+  4.28214744e-02  5.70675910e-01  5.70432305e-01 -4.56453413e-01
+  2.19220638e-01  1.00931615e-01 -4.16815460e-01 -1.81452949e-02
+ -2.06130177e-01  1.88855454e-01  7.21874982e-02 -3.98644269e-01
+  1.11933187e-01 -3.82775128e-01 -8.29187095e-01  5.30862510e-01
+  4.04352665e-01 -2.79407203e-01  5.26035056e-02 -9.07904863e-01
+  8.06909427e-03 -3.77721369e-01 -3.67465258e-01  8.85268077e-02
+  5.19790649e-01 -4.04890388e-01 -7.90794864e-02 -3.82457882e-01
+  1.30660146e-01  3.49677682e-01  5.74297197e-02 -5.17208159e-01
+ -1.45034552e-01 -1.47939518e-01 -2.79733986e-01 -2.57172257e-01
+  5.37569597e-02 -3.62000585e-01 -7.41011739e-01  2.60121554e-01
+  3.54545444e-01 -1.15066133e-01  5.98056555e-01 -1.65247157e-01
+ -4.75654870e-01  8.51910889e-01 -6.58464730e-02  2.92086929e-01
+ -1.07238817e+00  4.52486575e-01  1.21712638e-02  3.11746895e-01
+  2.59577423e-01 -4.26656842e-01  8.36751759e-01  1.57378778e-01
+  5.74146509e-01  2.20860779e-01 -1.23890615e+00  3.75883728e-01
+ -4.55155939e-01  1.09233528e-01 -1.04653418e+00  7.07176387e-01
+ -3.59104991e-01  4.69802797e-01  1.33326665e-01  2.66583741e-01
+  4.61708218e-01 -4.07876214e-04  4.31385338e-01  2.34657764e-01
+  4.36076343e-01  3.63925219e-01  1.37350249e+00  6.95786536e-01
+  2.87154645e-01 -4.52804603e-02 -1.04578003e-01  3.07339013e-01]",0.8977827
+922,Ady Endre,"ŐSZI, PIROS VIRÁGOK",https://verskorpusz.elte-dh.hu/view.php?id=1465,"
+
+
+Az Ősz piros virágait 
+
+Ismeritek, kis lyányok, akik jöttök 
+
+S félős, nevető vágyakkal köszöntök. 
+
+
+
+Az Ősz piros virágait, 
+
+Pirosaknak a leg-legpirosabbját 
+
+Mosti napjaim és nótáim adják. 
+
+
+
+Az Ősz piros virágait 
+
+Küldöm hozzátok ingyen vagy cserébe, 
+
+Hogy kegyetlen, kis kezetek letépje. 
+
+
+
+Az Ősz piros virágait, 
+
+Óh, drága, véres élve-virágok: 
+
+Így temetkeznek a büszke királyok. 
+
+",20. század,őszi piros virágok,az ősz piros virágait ismeritek kis lyányok akik jöttök s félős nevető vágyakkal köszöntök az ősz piros virágait pirosaknak a leg legpirosabbját mosti napjaim és nótáim adják az ősz piros virágait küldöm hozzátok ingyen vagy cserébe hogy kegyetlen kis kezetek letépje az ősz piros virágait óh drága véres élve virágok így temetkeznek a büszke királyok,őszi piros virágok az ősz piros virágait ismeritek kis lyányok akik jöttök s félős nevető vágyakkal köszöntök az ősz piros virágait pirosaknak a leg legpirosabbját mosti napjaim és nótáim adják az ősz piros virágait küldöm hozzátok ingyen vagy cserébe hogy kegyetlen kis kezetek letépje az ősz piros virágait óh drága véres élve virágok így temetkeznek a büszke királyok,"['őszi', 'piros', 'virág', 'az', 'ősz', 'piros', 'viráog', 'ismer', 'kis', 'lyány', 'aki', 'jött', 's', 'félős', 'nevető', 'vágy', 'köszönt', 'az', 'ősz', 'piros', 'virágait', 'pirosak', 'a', 'leg', 'legpirosabb', 'mosti', 'nap', 'és', 'nóta', 'ad', 'az', 'ősz', 'piros', 'viráog', 'küld', 'hoz', 'ingyen', 'vagy', 'csere', 'hogy', 'kegyetlen', 'kis', 'kezét', 'letépje', 'az', 'ősz', 'piros', 'viráog', 'óh', 'drága', 'véres', 'élve', 'virág', 'így', 'temetkez', 'a', 'büszke', 'király']","[-0.13596681  0.00534566  0.6586242   0.24572472 -0.20043777 -0.5869251
+ -0.00331611  1.0488054  -0.48771733  0.051229    0.10057537 -0.33469543
+ -0.03833297  0.62812704  0.39759976 -0.0029441   0.61821324 -0.22677177
+ -0.7090204  -1.5072138  -0.02728779  0.49878225  0.6479551  -0.9550415
+ -0.03589461  0.20940411 -0.4356648  -0.04175626  0.14151698  0.43472522
+  0.24285235 -0.2501663  -0.02444264 -0.6066997  -0.82158464  0.23403555
+  0.64413524 -0.35015965 -0.1250516  -0.76028883  0.1773968  -0.8397304
+ -0.31394356  0.513088    0.72803175 -0.2947225   0.00523189 -0.17645325
+  0.09486969  0.25377882  0.12194627 -0.06935763  0.11170848 -0.15897122
+ -0.5428894  -0.07154223  0.23130785 -0.61774015 -0.7669224   0.2067367
+  0.14417578 -0.05127922  0.41522908  0.09045988 -0.3334622   0.5789336
+  0.25484076  0.24875745 -1.084269    0.61694324  0.003297    0.09753331
+  0.2382726  -0.35890174  0.8689558  -0.10999258  0.6841181   0.05770641
+ -1.3354138   0.23783875 -0.47909388  0.18236019 -1.1310822   0.6217725
+ -0.3015388   0.24034765 -0.18812752  0.31841967  0.11299358  0.01219386
+  0.5776836   0.18958727  0.03677512  0.06306159  1.287409    0.7092008
+  0.41424012 -0.26575693 -0.31162623  0.11597556]",0.8962503
+561,Ady Endre,FEHÉR ASZTAL BÚCSÚZTATÓJA,https://verskorpusz.elte-dh.hu/view.php?id=1670,"
+
+
+Boros asztal, fehér asztal, 
+
+Telt poharak, kacagva bongók, 
+
+Víg, hős, legényi éjszakák, 
+
+Villámos kedvüek, csapongók, 
+
+Már elhagylak benneteket. 
+
+
+
+Szives órák, duzzadt órák, 
+
+Rólatok már lassan lekések, 
+
+Elmulasztom örömötök 
+
+S a régi szép feledkezések 
+
+Ritkán jönnek, alig-alig. 
+
+
+
+Boros asztal, fehér asztal, 
+
+Frigyesedésünk hajdan-hajdan 
+
+Képzelt gondokban született, 
+
+Örömnél is jobb ifju bajban 
+
+S most mint bagoly-hit szétszakad. 
+
+
+
+Szives órák, duzzadt órák, 
+
+Komorabbak s hígabbak lesztek 
+
+S a régi borosüvegek 
+
+Nyujtóznak, mint vén sírkeresztek 
+
+Vén temetőben valahol. 
+
+
+
+Ritkább-ritkább lesz a kortyom 
+
+S megtelek már síri malaszttal 
+
+S oly furcsa a ravatalom: 
+
+Egy boros asztal, fehér asztal 
+
+S virrasztóim telt üvegek. 
+
+",20. század,fehér asztal búcsúztatója,boros asztal fehér asztal telt poharak kacagva bongók víg hős legényi éjszakák villámos kedvüek csapongók már elhagylak benneteket szives órák duzzadt órák rólatok már lassan lekések elmulasztom örömötök s a régi szép feledkezések ritkán jönnek alig alig boros asztal fehér asztal frigyesedésünk hajdan hajdan képzelt gondokban született örömnél is jobb ifju bajban s most mint bagoly hit szétszakad szives órák duzzadt órák komorabbak s hígabbak lesztek s a régi borosüvegek nyujtóznak mint vén sírkeresztek vén temetőben valahol ritkább ritkább lesz a kortyom s megtelek már síri malaszttal s oly furcsa a ravatalom egy boros asztal fehér asztal s virrasztóim telt üvegek,fehér asztal búcsúztatója boros asztal fehér asztal telt poharak kacagva bongók víg hős legényi éjszakák villámos kedvüek csapongók már elhagylak benneteket szives órák duzzadt órák rólatok már lassan lekések elmulasztom örömötök s a régi szép feledkezések ritkán jönnek alig alig boros asztal fehér asztal frigyesedésünk hajdan hajdan képzelt gondokban született örömnél is jobb ifju bajban s most mint bagoly hit szétszakad szives órák duzzadt órák komorabbak s hígabbak lesztek s a régi borosüvegek nyujtóznak mint vén sírkeresztek vén temetőben valahol ritkább ritkább lesz a kortyom s megtelek már síri malaszttal s oly furcsa a ravatalom egy boros asztal fehér asztal s virrasztóim telt üvegek,"['fehér', 'asztal', 'búcsúztató', 'boros', 'asztal', 'fehér', 'asztal', 'telt', 'pohár', 'kacagva', 'bongó', 'víg', 'hős', 'legényi', 'éjszaka', 'villámos', 'kedvüek', 'csapongó', 'már', 'elhagylak', 'ti', 'szives', 'óra', 'duzzadt', 'óra', 'róla', 'már', 'lassú', 'lekés', 'elmulaszt', 'örömöt', 's', 'a', 'régi', 'szép', 'feledkezés', 'ritka', 'jön', 'alig', 'alig', 'boros', 'asztal', 'fehér', 'asztal', 'frigyesedés', 'hajdan', 'hajdan', 'képzelt', 'gond', 'született', 'öröm', 'is', 'jó', 'ifju', 'baj', 's', 'most', 'mint', 'bagoly', 'hit', 'szétszakad', 'szives', 'óra', 'duzzadt', 'óra', 'komor', 's', 'híg', 'lesz', 's', 'a', 'régi', 'borosüveg', 'nyujtóz', 'mint', 'vén', 'sírkereszt', 'vén', 'temető', 'valahol', 'ritka', 'ritka', 'lesz', 'a', 'kortyom', 's', 'megtel', 'már', 'síri', 'malaszt', 's', 'oly', 'furcsa', 'a', 'ravatalom', 'egy', 'boros', 'asztal', 'fehér', 'asztal', 's', 'virrasztó', 'telt', 'üveg']","[ 6.6981666e-02  1.0884051e-01  6.0051131e-01  6.1744306e-02
+ -1.3296518e-01 -6.0239685e-01 -9.0788789e-03  1.0667154e+00
+ -3.5379431e-01 -1.0869861e-01  1.3268073e-01 -1.4341071e-01
+  4.2444143e-02  5.8608520e-01  3.2989484e-01 -1.3194685e-01
+  8.6415666e-01 -3.0480303e-02 -6.4379799e-01 -1.1891679e+00
+ -5.9364371e-02  6.7596787e-01  6.8740016e-01 -5.9217924e-01
+ -9.8111279e-02  3.8659298e-01 -3.5856706e-01 -1.7374545e-02
+  3.5979867e-02  2.7524588e-01  1.8752600e-01 -2.1233924e-01
+ -1.1626025e-01 -4.0867895e-01 -6.6276175e-01  4.3490103e-01
+  1.7428772e-01 -3.6572722e-01 -1.9502150e-01 -8.2957619e-01
+ -6.3182712e-02 -2.4408637e-01  7.0952135e-04  4.5038989e-01
+  5.5154693e-01 -2.2758378e-01 -2.8780943e-01 -3.7941587e-01
+  9.3366459e-02  2.2517666e-01  1.4753300e-01 -3.2903892e-01
+ -1.3768178e-01 -2.7997506e-01 -3.9191765e-01 -4.6843559e-01
+  1.1288299e-02 -3.5758719e-01 -6.1692238e-01  1.1837762e-01
+  3.5972005e-01 -6.8414032e-02  4.4127101e-01  2.3737648e-01
+ -2.8130782e-01  5.9128517e-01  7.8412313e-03  5.0485623e-01
+ -1.0745107e+00  4.8202509e-01 -2.9003382e-02  3.1097367e-01
+  5.4852471e-02 -2.9261634e-01  6.9533062e-01  7.6350935e-02
+  6.4090186e-01  1.2321157e-01 -1.1161234e+00  1.3932875e-01
+ -4.9341443e-01  1.3611995e-01 -9.2353696e-01  5.1687706e-01
+ -1.5289107e-01  4.1599005e-01  6.8941496e-02  4.0161112e-01
+  2.1668659e-01  1.2581737e-01  5.5383104e-01  3.4357831e-02
+  4.0981751e-02  2.1593906e-01  1.2854784e+00  6.5026253e-01
+  1.6115557e-01 -2.3586211e-01 -8.3161004e-02 -2.4191873e-02]",0.89426494
+4341,Fazekas Mihály,Az első olvasztó szellőhöz,https://verskorpusz.elte-dh.hu/view.php?id=11334,"
+
+
+Idvez légy óh lágy szelletnek 
+
+Első nyájas párája, 
+
+A szendergő természetnek 
+
+Felserkentő postája, 
+
+Jer, végy bosszút csendességgel 
+
+A méreggel tele szeleken, 
+
+S hirdess békét víg lengéssel 
+
+A megdurvult komor egeken. 
+
+
+
+Majd a mord tél vasmarkának 
+
+Jámbor meglágyúlásán, 
+
+S a fagy zúzos páncéljának 
+
+Harmattá lett válásán 
+
+A szép környék örvendezvén 
+
+Zöld bársonnyal befedi magát 
+
+S áldoz néked, tömjénezvén 
+
+Fűszerszámos viola szagát. 
+
+
+
+A kis tollas nép zengését 
+
+Hallom már a berkekben, 
+
+Pusztult honjok zöldűlését 
+
+Sürgetvén víg énekben, 
+
+Járd bé kis szél lengéseddel 
+
+A gyöngyellő ligetek ölét, 
+
+Háladásul majd ott vedd el 
+
+Érző szívünk öröme jelét. 
+
+",19. század,az első olvasztó szellőhöz,idvez légy óh lágy szelletnek első nyájas párája a szendergő természetnek felserkentő postája jer végy bosszút csendességgel a méreggel tele szeleken s hirdess békét víg lengéssel a megdurvult komor egeken majd a mord tél vasmarkának jámbor meglágyúlásán s a fagy zúzos páncéljának harmattá lett válásán a szép környék örvendezvén zöld bársonnyal befedi magát s áldoz néked tömjénezvén fűszerszámos viola szagát a kis tollas nép zengését hallom már a berkekben pusztult honjok zöldűlését sürgetvén víg énekben járd bé kis szél lengéseddel a gyöngyellő ligetek ölét háladásul majd ott vedd el érző szívünk öröme jelét,az első olvasztó szellőhöz idvez légy óh lágy szelletnek első nyájas párája a szendergő természetnek felserkentő postája jer végy bosszút csendességgel a méreggel tele szeleken s hirdess békét víg lengéssel a megdurvult komor egeken majd a mord tél vasmarkának jámbor meglágyúlásán s a fagy zúzos páncéljának harmattá lett válásán a szép környék örvendezvén zöld bársonnyal befedi magát s áldoz néked tömjénezvén fűszerszámos viola szagát a kis tollas nép zengését hallom már a berkekben pusztult honjok zöldűlését sürgetvén víg énekben járd bé kis szél lengéseddel a gyöngyellő ligetek ölét háladásul majd ott vedd el érző szívünk öröme jelét,"['az', 'első', 'olvasztó', 'szellő', 'idvez', 'légy', 'óh', 'lágy', 'szellet', 'első', 'nyájas', 'pára', 'a', 'szendergő', 'természet', 'felserkentő', 'posta', 'jer', 'végy', 'bosszú', 'csendesség', 'a', 'méreg', 'tele', 'szel', 's', 'hirdess', 'béke', 'víg', 'lengés', 'a', 'megdurvult', 'komor', 'eg', 'majd', 'a', 'mord', 'tél', 'vasmark', 'jámbor', 'meglágyúlás', 's', 'a', 'fagy', 'zúzos', 'páncél', 'harmat', 'lesz', 'válás', 'a', 'szép', 'környék', 'örvendezvén', 'zöld', 'bársony', 'befed', 'maga', 's', 'áldoz', 'néki', 'tömjénezvén', 'fűszerszámos', 'viola', 'szag', 'a', 'kis', 'tollas', 'nép', 'zengés', 'hall', 'már', 'a', 'berek', 'pusztult', 'honj', 'zöldűlés', 'sürgetvén', 'víg', 'én', 'járd', 'bé', 'kis', 'szél', 'lengésed', 'a', 'gyöngyellő', 'liget', 'öl', 'háladásul', 'majd', 'ott', 'vesz', 'el', 'érző', 'szív', 'öröm', 'jel']","[ 0.07168274  0.21276641  0.3464077   0.22108011 -0.19906741 -0.4508873
+  0.15223554  1.0442394  -0.38733524  0.14417073 -0.00621669 -0.28457698
+  0.08989325  0.5816437   0.07962056  0.01685134  0.7549074  -0.31276232
+ -0.47780555 -1.1434517   0.1400105   0.47336996  0.48830205 -0.45534465
+ -0.01295845  0.07630917 -0.43790573 -0.09600022  0.01700171  0.43842688
+  0.2767232  -0.147931    0.14389011 -0.41148245 -0.8666761   0.3034581
+  0.48658663 -0.20759916 -0.24608766 -0.85406846  0.01566554 -0.39231262
+ -0.3677284   0.3139421   0.52696264 -0.27152115 -0.05774246 -0.19221526
+  0.19140086  0.3264339   0.01763587 -0.16143021 -0.1265077  -0.30743724
+ -0.35667914 -0.14589177 -0.04042243 -0.3724035  -0.6312952  -0.0121653
+  0.24987558 -0.11921588  0.4079921   0.05698459 -0.23811488  0.5936765
+  0.06183242  0.32468465 -0.9412001   0.35231906 -0.04655706  0.14039116
+  0.20439282 -0.43829262  0.6767064   0.1250968   0.6826152   0.10878567
+ -0.9479265   0.28633803 -0.32763353 -0.02728987 -0.7603159   0.5843653
+ -0.20394018  0.25199583  0.16355559  0.2444797   0.29252535  0.06386337
+  0.54097563  0.18183352  0.20315355  0.18912487  1.3241113   0.6657718
+  0.19643874 -0.12481729 -0.05495127  0.10340552]",0.8932353
+12733,Vörösmarty Mihály,(DÉL VALA ÉRTELMED...),https://verskorpusz.elte-dh.hu/view.php?id=12477,"
+
+
+Dél vala értelmed, jó szíved csillagos éjfél, 
+
+A hon egén egy szép nap köre húnyt le veled. 
+
+",19. század,dél vala értelmed,dél vala értelmed jó szíved csillagos éjfél a hon egén egy szép nap köre húnyt le veled,dél vala értelmed dél vala értelmed jó szíved csillagos éjfél a hon egén egy szép nap köre húnyt le veled,"['dél', 'vala', 'értelmed', 'dél', 'vala', 'értelmed', 'jó', 'szív', 'csillagos', 'éjfél', 'a', 'hon', 'eg', 'egy', 'szép', 'nap', 'kör', 'húny', 'le', 'vele']","[-0.391986    0.16512564  0.54608214 -0.00193254 -0.26638448 -0.67161214
+  0.04714758  1.3137351  -0.2101394  -0.22057083 -0.25169736 -0.43157062
+  0.24954121  0.8235663  -0.03938296 -0.06449562  0.87185985  0.10530684
+ -0.6633514  -1.0798465  -0.02180551  0.41706032  1.0638285  -0.7387582
+  0.23554304  0.11751159 -0.66868556 -0.24887495 -0.31444255  0.20183218
+  0.05414908 -0.12245872  0.33426848 -0.5466896  -0.4904216   0.49592185
+  0.4766082  -0.41007766  0.00668514 -0.867997    0.37120777 -0.53112924
+ -0.46295986  0.34137326  0.8434936  -0.14999202 -0.40393144 -0.1890625
+  0.14792266  0.08212222  0.5040595  -0.59316117 -0.28070295 -0.40286312
+ -0.18432899 -0.27617055 -0.13686804 -0.44680977 -0.5678972   0.11823289
+  0.29957366 -0.33775783  0.77254     0.293066   -0.5137187   0.7637066
+ -0.20349494  0.23801634 -0.98695916  0.38938162 -0.06898007  0.22909868
+  0.1851172  -0.20221941  0.7795832   0.20814243  0.79445267 -0.04987262
+ -1.1087717   0.43294063 -0.6116351   0.06344509 -1.434372    0.693874
+ -0.32240278  0.39143497  0.04922872  0.45376366  0.5243846   0.29355177
+  0.38234678  0.19585964  0.03608301  0.30674714  1.533064    1.0907156
+  0.35802534 -0.21235688 -0.31588978  0.06500211]",0.8930568
+1019,Ady Endre,THAISZOK TAVASZI ÜNNEPE,https://verskorpusz.elte-dh.hu/view.php?id=1953,"
+
+
+Kék hajnal, most szalad 
+
+Fészkébe az éjjel. 
+
+Tavasz van. 
+
+Viszem a leányokat 
+
+Föl a hegyre 
+
+Síppal, hegedűvel, nyári zenével. 
+
+
+
+Kendőzött karaván, 
+
+Eleven, buja kertek, 
+
+Éji leányok. 
+
+Itt van az új Pán: 
+
+Gyertek utánam, 
+
+Szomorú Thaiszok, gyertek, gyertek. 
+
+
+
+A Duna harsog, 
+
+Ligetek zendülve köszönnek: 
+
+Ím, jön az új Pán 
+
+S az új leányok, 
+
+Az éji nimfák, 
+
+Budapest leányai jönnek. 
+
+
+
+A csókos város pihenjen, 
+
+Ez a tavasznak ő csoda-napja. 
+
+Szűz szerelemről énekeljetek, 
+
+Szegény leányok. 
+
+Ez egy napon 
+
+Csókját pénzért Thaisz se adja. 
+
+
+
+Festékes ajkaitok elé 
+
+A szent tavasz virágait tartom, 
+
+Virágra hulljon ma a csókotok: 
+
+Ma nem úr a Pénz. 
+
+Énekeljetek 
+
+És siessetek, mert jön az alkony. 
+
+
+
+Bús alkony, most rohan 
+
+Fészkéből az éjjel. 
+
+Budapest üzen: 
+
+Indul már a Pénz, 
+
+Megtört a varázs, 
+
+Menjetek leányok szerte-széjjel. 
+
+",20. század,thaiszok tavaszi ünnepe,kék hajnal most szalad fészkébe az éjjel tavasz van viszem a leányokat föl a hegyre síppal hegedűvel nyári zenével kendőzött karaván eleven buja kertek éji leányok itt van az új pán gyertek utánam szomorú thaiszok gyertek gyertek a duna harsog ligetek zendülve köszönnek ím jön az új pán s az új leányok az éji nimfák budapest leányai jönnek a csókos város pihenjen ez a tavasznak ő csoda napja szűz szerelemről énekeljetek szegény leányok ez egy napon csókját pénzért thaisz se adja festékes ajkaitok elé a szent tavasz virágait tartom virágra hulljon ma a csókotok ma nem úr a pénz énekeljetek és siessetek mert jön az alkony bús alkony most rohan fészkéből az éjjel budapest üzen indul már a pénz megtört a varázs menjetek leányok szerte széjjel,thaiszok tavaszi ünnepe kék hajnal most szalad fészkébe az éjjel tavasz van viszem a leányokat föl a hegyre síppal hegedűvel nyári zenével kendőzött karaván eleven buja kertek éji leányok itt van az új pán gyertek utánam szomorú thaiszok gyertek gyertek a duna harsog ligetek zendülve köszönnek ím jön az új pán s az új leányok az éji nimfák budapest leányai jönnek a csókos város pihenjen ez a tavasznak ő csoda napja szűz szerelemről énekeljetek szegény leányok ez egy napon csókját pénzért thaisz se adja festékes ajkaitok elé a szent tavasz virágait tartom virágra hulljon ma a csókotok ma nem úr a pénz énekeljetek és siessetek mert jön az alkony bús alkony most rohan fészkéből az éjjel budapest üzen indul már a pénz megtört a varázs menjetek leányok szerte széjjel,"['thaisz', 'tavaszi', 'ünnep', 'kék', 'hajnal', 'most', 'szalad', 'fészkébe', 'az', 'éjjel', 'tavasz', 'van', 'visz', 'a', 'leány', 'föl', 'a', 'hegy', 'síp', 'hegedű', 'nyári', 'zene', 'kendőzött', 'karaván', 'eleven', 'buja', 'kert', 'éji', 'leány', 'itt', 'van', 'az', 'új', 'pán', 'gyert', 'utána', 'szomorú', 'thaisz', 'gyert', 'gyert', 'a', 'duna', 'harsog', 'liget', 'zendülve', 'köszön', 'ím', 'jön', 'az', 'új', 'pán', 's', 'az', 'új', 'leány', 'az', 'éji', 'nimfa', 'budapest', 'leány', 'jön', 'a', 'csókos', 'város', 'pihen', 'ez', 'a', 'tavasz', 'ő', 'csoda', 'nap', 'szűz', 'szerelem', 'énekeljet', 'szegény', 'leány', 'ez', 'egy', 'nap', 'csók', 'pénz', 'thaisz', 'se', 'ad', 'festékes', 'ajkait', 'elé', 'a', 'szent', 'tavasz', 'viráog', 'tart', 'virág', 'hull', 'ma', 'a', 'csókoik', 'ma', 'nem', 'úr', 'a', 'pénz', 'énekel', 'és', 'siesset', 'mert', 'jön', 'az', 'alkony', 'bús', 'alkony', 'most', 'rohan', 'fészek', 'az', 'éjjel', 'budapest', 'üzen', 'indul', 'már', 'a', 'pénz', 'megtörik', 'a', 'varázs', 'megy', 'leány', 'szerte', 'széjjel']","[-0.16991737  0.10877906  0.66424835  0.23832624 -0.27180102 -0.6483127
+  0.00553963  1.0627861  -0.3939613  -0.03102273  0.01518182 -0.2845422
+ -0.0260388   0.7693703   0.28690654  0.01949045  0.81428903 -0.03293778
+ -0.7868042  -1.4703349  -0.04738555  0.5401245   0.92382485 -0.80731416
+  0.04176291  0.21419817 -0.56356555 -0.06862278  0.07437791  0.42344597
+  0.16871652 -0.32362756  0.27896756 -0.6029279  -0.9250092   0.32331735
+  0.5966303  -0.44092873 -0.18636331 -1.0397041   0.0989247  -0.60645306
+ -0.36809176  0.28746802  0.7946541  -0.20233689 -0.22007331 -0.3770495
+  0.08520713  0.2574827   0.20076782 -0.15199505 -0.11288921 -0.31501642
+ -0.40359125 -0.373418    0.163749   -0.459268   -0.7092189   0.32719526
+  0.24457064 -0.13046382  0.48750597  0.07655251 -0.2580312   0.74297255
+  0.01675418  0.282273   -1.0717164   0.6315212  -0.17848185  0.17334828
+  0.16784951 -0.28589404  1.012836   -0.06835427  0.6439322  -0.02078119
+ -1.4175388   0.278578   -0.651758    0.18098886 -1.0640209   0.64337987
+ -0.46295017  0.32146466  0.06589101  0.29222164  0.3667722   0.16607219
+  0.66465294  0.23956303  0.05249853  0.16597474  1.5359788   0.720283
+  0.19984734 -0.09953566 -0.17702353  0.21974844]",0.8928361
+6174,Juhász Gyula,Nagyboldogasszony,https://verskorpusz.elte-dh.hu/view.php?id=9298,"
+
+
+Holdas, nyári éjszakában 
+
+Hűs mezők ölébe fekve, 
+
+Messze tájon álmodik most 
+
+Ferenc József regimentje. 
+
+
+
+Magyar fiúk édes álma: 
+
+Szép leányok, szabad rónák, 
+
+Míg fölöttünk tiszta fényben 
+
+Tündököl a nagy mennyország. 
+
+
+
+S mintha ifjú homlokukra 
+
+Rózsa hullna, csillag szállna: 
+
+Őrködik az álmaikra 
+
+Magyarország Patrónája. 
+
+",20. század,nagyboldogasszony,holdas nyári éjszakában hűs mezők ölébe fekve messze tájon álmodik most ferenc józsef regimentje magyar fiúk édes álma szép leányok szabad rónák míg fölöttünk tiszta fényben tündököl a nagy mennyország s mintha ifjú homlokukra rózsa hullna csillag szállna őrködik az álmaikra magyarország patrónája,nagyboldogasszony holdas nyári éjszakában hűs mezők ölébe fekve messze tájon álmodik most ferenc józsef regimentje magyar fiúk édes álma szép leányok szabad rónák míg fölöttünk tiszta fényben tündököl a nagy mennyország s mintha ifjú homlokukra rózsa hullna csillag szállna őrködik az álmaikra magyarország patrónája,"['nagyboldogasszony', 'holdas', 'nyári', 'éjszaka', 'hűs', 'mező', 'öl', 'fekve', 'messze', 'táj', 'álmodik', 'most', 'ferenc', 'józsef', 'regiment', 'magyar', 'fiú', 'édes', 'álom', 'szép', 'leány', 'szabad', 'rónák', 'míg', 'fölötte', 'tiszta', 'fény', 'tündököl', 'a', 'nagy', 'mennyország', 's', 'mintha', 'ifjú', 'homlokukra', 'rózsa', 'hullna', 'csillag', 'száll', 'őrködik', 'az', 'álmaikra', 'magyarország', 'patróna']","[-0.20390321  0.09416365  0.26044878  0.26512897 -0.14643523 -0.4347832
+  0.18425371  1.0377876  -0.4420703   0.26076528  0.08024624 -0.24375997
+  0.16684155  0.6489401   0.06594681 -0.03916791  0.92523617 -0.02617404
+ -0.7804518  -1.271466    0.00738319  0.4715838   0.9104534  -0.7306789
+  0.09082138 -0.13437223 -0.5537336  -0.16869174 -0.17947721  0.34073985
+  0.18532087 -0.37704957  0.31801626 -0.7251545  -0.73005986  0.17920594
+  0.48996964 -0.30831334 -0.06004291 -0.77112675  0.2556464  -0.5826642
+ -0.18499888  0.41461632  0.72071916 -0.13073342  0.0766096  -0.13383442
+  0.11523128  0.25085795  0.04964551 -0.398503    0.01620978 -0.18520111
+ -0.5864556  -0.06845792 -0.01545905 -0.2957128  -0.79815847  0.15542103
+  0.48568326 -0.18806523  0.48794767  0.01732883 -0.41290084  0.77492774
+  0.07110122  0.31444597 -1.0445355   0.31382623 -0.07596879  0.19301061
+  0.42580575 -0.5033729   0.7049072   0.123487    0.8060116   0.22129089
+ -1.3499541   0.3586806  -0.5831964   0.08961647 -1.2612717   0.6684644
+ -0.41996238  0.349406   -0.03072348  0.380702    0.38205004  0.05116347
+  0.42401934  0.0176398  -0.07932829  0.41664588  1.2808963   0.65781826
+  0.40351057  0.08681656 -0.26745307 -0.0151736 ]",0.8911027
+4060,Dsida Jenő,Szerelmes ajándék,https://verskorpusz.elte-dh.hu/view.php?id=3537,"
+
+
+Vers helyett szivesen szőnék ma lompos 
+
+szőnyeget puha gyapjuból szobádba, 
+
+pompás Perzsia száz mesés szinével 
+
+ékes kis teritőt, dús-borzosat, mely 
+
+tiszta ágyad előtt heverne mindig. 
+
+Reggelente, mikor lelépsz az ágyról 
+
+s lenge inged alatt tüzelve borzong 
+
+álmos tested a hűvöses homályban, 
+
+tennéd rá puha lábadat mezítlen. 
+
+S míg csiklandva becézi bársonybolyha 
+
+zsenge talpadat és meleg bokádat, 
+
+bágyadtan bizseregve énreám és 
+
+szomjasan tapadó szájamra gondolj. 
+
+",20. század,szerelmes ajándék,vers helyett szivesen szőnék ma lompos szőnyeget puha gyapjuból szobádba pompás perzsia száz mesés szinével ékes kis teritőt dús borzosat mely tiszta ágyad előtt heverne mindig reggelente mikor lelépsz az ágyról s lenge inged alatt tüzelve borzong álmos tested a hűvöses homályban tennéd rá puha lábadat mezítlen s míg csiklandva becézi bársonybolyha zsenge talpadat és meleg bokádat bágyadtan bizseregve énreám és szomjasan tapadó szájamra gondolj,szerelmes ajándék vers helyett szivesen szőnék ma lompos szőnyeget puha gyapjuból szobádba pompás perzsia száz mesés szinével ékes kis teritőt dús borzosat mely tiszta ágyad előtt heverne mindig reggelente mikor lelépsz az ágyról s lenge inged alatt tüzelve borzong álmos tested a hűvöses homályban tennéd rá puha lábadat mezítlen s míg csiklandva becézi bársonybolyha zsenge talpadat és meleg bokádat bágyadtan bizseregve énreám és szomjasan tapadó szájamra gondolj,"['szerelmes', 'ajándék', 'vers', 'helyett', 'szives', 'sző', 'ma', 'lompos', 'szőnyeg', 'puha', 'gyapju', 'szobád', 'pompás', 'perzsia', 'száz', 'mesés', 'szin', 'ékes', 'kis', 'teritő', 'dús', 'borzos', 'mely', 'tiszta', 'ágyad', 'előtt', 'hever', 'mindig', 'reggelente', 'mikor', 'lelép', 'az', 'ágy', 's', 'lenge', 'ing', 'alatt', 'tüzelve', 'borzong', 'álmos', 'teste', 'a', 'hűvöses', 'homály', 'tennéd', 'ő', 'puha', 'lábad', 'mezítlen', 's', 'míg', 'csiklandva', 'becéz', 'bársonybolyha', 'zsenge', 'talpadat', 'és', 'meleg', 'bokád', 'bágyadt', 'bizseregve', 'énreám', 'és', 'szomjas', 'tapadó', 'szájam', 'gondol']","[ 0.11175285  0.13945946  0.36889362  0.07843992 -0.09738138 -0.48137876
+  0.1164964   1.0354091  -0.35478848  0.06074531  0.07666855 -0.19712976
+  0.05223952  0.41775098  0.24412522 -0.14309023  0.64412796 -0.17332794
+ -0.5861798  -0.87894374  0.1125083   0.5358979   0.41088814 -0.46942422
+ -0.06776777  0.07246015 -0.39838687 -0.10981002  0.00175615  0.3194644
+  0.1990668  -0.19044979 -0.15117736 -0.27478105 -0.5153974   0.37439814
+  0.35303864 -0.2596794  -0.09460054 -0.6454761   0.0995551  -0.4086534
+ -0.13273625  0.36391973  0.47070926 -0.19924718 -0.06750862 -0.04182402
+  0.08378146  0.27072963 -0.01316914 -0.38775522  0.02336962 -0.29198503
+ -0.38811535 -0.08132923  0.13048229 -0.31137004 -0.6344282   0.21850705
+  0.27043864 -0.04311378  0.3409188   0.09415442 -0.26478362  0.5155423
+  0.10573397  0.33443546 -0.868653    0.3087187  -0.03441219  0.09791644
+  0.21197796 -0.4314282   0.49043456  0.10468126  0.58960426 -0.04173486
+ -0.835977    0.1485373  -0.2452639   0.18535002 -0.84161925  0.44510442
+ -0.12802896  0.20680471 -0.11090392  0.33948794  0.14497562  0.05904068
+  0.40624532  0.03131037 -0.02933796  0.19229406  1.0548751   0.52665895
+  0.26335055 -0.2689536  -0.04857648  0.00953464]",0.8903509
+6175,Juhász Gyula,Nagyvárad,https://verskorpusz.elte-dh.hu/view.php?id=9628,"
+
+
+A kőrösmenti Párizs régi fénye 
+
+Felém ragyog az emlék rőt ködén, 
+
+Egy ifjúság reménye és regénye 
+
+Ott álmodik a szőlőhegy tövén. 
+
+
+
+A szőlőhegy tövén a régi kocsma, 
+
+A piros abrosz és piros borok, 
+
+Fiatalságunk bátor indulója, 
+
+Fölöttetek fekete gyász borong. 
+
+
+
+Redakciónk, ahonnan sírva, zengve 
+
+Világnak indult ifjú Ady Endre, 
+
+Rozoga asztal, most ki írja sorsát, 
+
+
+
+Ki virraszt most melletted régi asztal, 
+
+Hogy megterülj csodával és malaszttal, 
+
+Dallal, mitől fölzengjen Magyarország! 
+
+",20. század,nagyvárad,a kőrösmenti párizs régi fénye felém ragyog az emlék rőt ködén egy ifjúság reménye és regénye ott álmodik a szőlőhegy tövén a szőlőhegy tövén a régi kocsma a piros abrosz és piros borok fiatalságunk bátor indulója fölöttetek fekete gyász borong redakciónk ahonnan sírva zengve világnak indult ifjú ady endre rozoga asztal most ki írja sorsát ki virraszt most melletted régi asztal hogy megterülj csodával és malaszttal dallal mitől fölzengjen magyarország,nagyvárad a kőrösmenti párizs régi fénye felém ragyog az emlék rőt ködén egy ifjúság reménye és regénye ott álmodik a szőlőhegy tövén a szőlőhegy tövén a régi kocsma a piros abrosz és piros borok fiatalságunk bátor indulója fölöttetek fekete gyász borong redakciónk ahonnan sírva zengve világnak indult ifjú ady endre rozoga asztal most ki írja sorsát ki virraszt most melletted régi asztal hogy megterülj csodával és malaszttal dallal mitől fölzengjen magyarország,"['nagyvárad', 'a', 'kőrösmenti', 'párizs', 'régi', 'fény', 'feléje', 'ragyog', 'az', 'emlék', 'rőt', 'köde', 'egy', 'ifjúság', 'remény', 'és', 'regény', 'ott', 'álmodik', 'a', 'szőlőhegy', 'tő', 'a', 'szőlőhegy', 'tövén', 'a', 'régi', 'kocsma', 'a', 'piros', 'abrosz', 'és', 'piros', 'bor', 'fiatalság', 'bátor', 'induló', 'fölötte', 'fekete', 'gyász', 'borong', 'redakció', 'ahonnan', 'sírva', 'zengve', 'világ', 'indul', 'ifjú', 'ady', 'endre', 'rozoga', 'asztal', 'most', 'ki', 'ír', 'sors', 'ki', 'virraszt', 'most', 'mellette', 'régi', 'asztal', 'hogy', 'megterülj', 'csoda', 'és', 'malaszt', 'dal', 'mi', 'fölzengik', 'magyarország']","[-0.05374674  0.06356193  0.31886876  0.01393289 -0.09176822 -0.5558088
+  0.02449211  1.107083   -0.35126022 -0.14623788  0.09488226 -0.21156624
+  0.06490776  0.6086559   0.19082752 -0.16115415  0.7425768   0.02261069
+ -0.6902207  -1.15283     0.03040678  0.5550641   0.6850891  -0.55813485
+  0.06029863  0.22842109 -0.39645725  0.05727928  0.05449287  0.3131502
+  0.17663275 -0.33022386 -0.05677187 -0.38665965 -0.7685265   0.45769027
+  0.3392923  -0.36695862 -0.10670384 -0.9497441   0.02690361 -0.4723063
+ -0.30333027  0.38725877  0.5022986  -0.27875397 -0.0926863  -0.36261955
+  0.08300308  0.35783845  0.01595767 -0.39188698  0.01886096 -0.25837502
+ -0.2930742  -0.2682181   0.03961471 -0.35703278 -0.69464356  0.2332519
+  0.2819436  -0.19426934  0.6048625  -0.02934151 -0.37931317  0.741222
+ -0.00721867  0.47268063 -1.1433257   0.5187722  -0.02378056  0.25438848
+  0.34825316 -0.38088316  0.8007829   0.09083628  0.62728035  0.0178624
+ -1.2554492   0.2441951  -0.45053652  0.25289154 -0.99434316  0.61705226
+ -0.201118    0.344212    0.06328538  0.3806038   0.25923583  0.08721123
+  0.57478535  0.12421387  0.16156772  0.18440032  1.4275339   0.70136136
+  0.10561831 -0.12336602  0.01292572  0.08304602]",0.8900051
+4374,Fazekas Mihály,Nyári esti dal,https://verskorpusz.elte-dh.hu/view.php?id=11351,"
+
+
+Halkkal ingó lanyha pára! 
+
+Szálldogáló harmatok! 
+
+Kis furuglyám lágy szavára 
+
+Tiszta hangot adjatok; 
+
+Lengd be véle gyenge szellet 
+
+Sík mezőnk határait, 
+
+A juhász a nyájja mellett 
+
+Hadd fülelje sorjait. 
+
+
+
+Míg az estve bíborozza 
+
+A lement nap hajnalát, 
+
+Míg az éjj becsillagozza 
+
+Szétterítve fátyolát: 
+
+Addig a menny főldre hinti 
+
+Balzsamának harmatit, 
+
+S új erővel áldva inti 
+
+Új örömre állatit. 
+
+
+
+A mocsáros nép kuruttyol, 
+
+Prüccsög a sok kis bogár, 
+
+Réce hápog, fürj palattyol, 
+
+Hangicsál egy kis madár. 
+
+Jó napunkat felcserélő 
+
+Édes esti hajnalom! 
+
+Téged áld e tenger élő, 
+
+Téged áld e kis dalom. 
+
+
+
+Harmatoddal részegűlve 
+
+A virággal tarka rét, 
+
+Hímje nővel egyesűlve 
+
+Néked ontja fűszerét. 
+
+A nap éles fénnye súllyán 
+
+Minthogy úntig szenvedett 
+
+A kaszás, a szűre ujján 
+
+Alva tisztel tégedet. 
+
+
+
+Óh, palolj rá, csendes este, 
+
+Nyugtató lehelletet, 
+
+Hogy törődött vére, teste 
+
+Újra nyerjen életet. 
+
+Szállj le rám is sátorozva, 
+
+Szenderítő nyúgalom; 
+
+Közbe-közbe szunnyadozva 
+
+Csendesedj le, kis dalom. 
+
+",19. század,nyári esti dal,halkkal ingó lanyha pára szálldogáló harmatok kis furuglyám lágy szavára tiszta hangot adjatok lengd be véle gyenge szellet sík mezőnk határait a juhász a nyájja mellett hadd fülelje sorjait míg az estve bíborozza a lement nap hajnalát míg az éjj becsillagozza szétterítve fátyolát addig a menny főldre hinti balzsamának harmatit s új erővel áldva inti új örömre állatit a mocsáros nép kuruttyol prüccsög a sok kis bogár réce hápog fürj palattyol hangicsál egy kis madár jó napunkat felcserélő édes esti hajnalom téged áld e tenger élő téged áld e kis dalom harmatoddal részegűlve a virággal tarka rét hímje nővel egyesűlve néked ontja fűszerét a nap éles fénnye súllyán minthogy úntig szenvedett a kaszás a szűre ujján alva tisztel tégedet óh palolj rá csendes este nyugtató lehelletet hogy törődött vére teste újra nyerjen életet szállj le rám is sátorozva szenderítő nyúgalom közbe közbe szunnyadozva csendesedj le kis dalom,nyári esti dal halkkal ingó lanyha pára szálldogáló harmatok kis furuglyám lágy szavára tiszta hangot adjatok lengd be véle gyenge szellet sík mezőnk határait a juhász a nyájja mellett hadd fülelje sorjait míg az estve bíborozza a lement nap hajnalát míg az éjj becsillagozza szétterítve fátyolát addig a menny főldre hinti balzsamának harmatit s új erővel áldva inti új örömre állatit a mocsáros nép kuruttyol prüccsög a sok kis bogár réce hápog fürj palattyol hangicsál egy kis madár jó napunkat felcserélő édes esti hajnalom téged áld e tenger élő téged áld e kis dalom harmatoddal részegűlve a virággal tarka rét hímje nővel egyesűlve néked ontja fűszerét a nap éles fénnye súllyán minthogy úntig szenvedett a kaszás a szűre ujján alva tisztel tégedet óh palolj rá csendes este nyugtató lehelletet hogy törődött vére teste újra nyerjen életet szállj le rám is sátorozva szenderítő nyúgalom közbe közbe szunnyadozva csendesedj le kis dalom,"['nyári', 'esti', 'dal', 'halk', 'ingó', 'lanyha', 'pa', 'szálldogáló', 'harmat', 'kis', 'furuglya', 'lágy', 'szó', 'tiszta', 'hang', 'ad', 'lengd', 'be', 'véle', 'gyenge', 'szellet', 'sík', 'mező', 'határ', 'a', 'juhász', 'a', 'nyájja', 'mellett', 'hadd', 'fülel', 'sorj', 'míg', 'az', 'estve', 'bíboroz', 'a', 'lement', 'nap', 'hajnal', 'míg', 'az', 'éjj', 'becsillagoz', 'szétterítve', 'fátyol', 'addig', 'a', 'menny', 'főld', 'hint', 'balzsama', 'harmati', 's', 'új', 'erő', 'áldva', 'int', 'új', 'öröm', 'állati', 'a', 'mocsáros', 'nép', 'kuruttyol', 'prüccsög', 'a', 'sok', 'kis', 'bogár', 'réce', 'hápog', 'fürj', 'palattyol', 'hangicsál', 'egy', 'kis', 'madár', 'jó', 'nap', 'felcserélő', 'édes', 'esti', 'hajnalom', 'te', 'áld', 'e', 'tenger', 'élő', 'te', 'áld', 'e', 'kis', 'dalom', 'harmatod', 'részegűlve', 'a', 'virág', 'tarka', 'rét', 'hím', 'nő', 'egyesűlve', 'néki', 'ont', 'fűszer', 'a', 'nap', 'éles', 'fénny', 'súlly', 'minthogy', 'únt', 'szenved', 'a', 'kaszás', 'a', 'szű', 'ujj', 'alva', 'tisztel', 'téged', 'óh', 'palol', 'ő', 'csendes', 'este', 'nyugtató', 'lehellet', 'hogy', 'törődik', 'vér', 'test', 'újra', 'nyer', 'élet', 'száll', 'le', 'rá', 'is', 'sátorozva', 'szenderítő', 'nyúgalom', 'közbe', 'közbe', 'szunnyadozva', 'csendesed', 'le', 'kis', 'dalom']","[-0.07812676  0.14240672  0.32068217  0.12749991 -0.18561417 -0.31752756
+  0.18730788  0.9501098  -0.35915974  0.22296496 -0.11515086 -0.2335819
+  0.07576677  0.5358733   0.00297183 -0.05961805  0.61671144 -0.21612203
+ -0.6511731  -1.1203482   0.12182462  0.41710308  0.4925404  -0.63758045
+  0.01172804  0.02570626 -0.4570753  -0.15515633 -0.08503799  0.3690881
+  0.1581097  -0.14643973  0.18865272 -0.4929419  -0.80702674  0.3624819
+  0.4695169  -0.3176348  -0.27354702 -0.8488969   0.16240317 -0.5377112
+ -0.40685442  0.34879693  0.56076413 -0.37385014 -0.01790482 -0.1834788
+  0.1733822   0.33864963  0.06596602 -0.26833293 -0.04308296 -0.31462106
+ -0.33564302 -0.20590533  0.06028774 -0.3969777  -0.68094164  0.09675056
+  0.36438984 -0.17207837  0.49846953  0.02644759 -0.2667046   0.5260488
+  0.08335671  0.37329245 -1.0114764   0.43429643 -0.07273801  0.12061348
+  0.20362614 -0.40099138  0.6896434   0.11316077  0.6379476   0.01957159
+ -1.0448414   0.30176926 -0.33497065  0.08285128 -0.94007856  0.56268334
+ -0.2219204   0.25380924  0.09084933  0.36084205  0.3346897   0.15711133
+  0.5140188   0.20119204  0.08281042  0.22056659  1.3680326   0.6319039
+  0.17148942 -0.0761401  -0.09717152  0.11512418]",0.8899656
+8195,Madách Imre,Kertben Etelkéhez,https://verskorpusz.elte-dh.hu/view.php?id=10783,"
+
+
+Rózsakertben testvérek közt 
+
+Ültél, lányka, nyári reggel. 
+
+Szent imát rebegtek ajkid 
+
+Buzgalommal, hű reménnyel. 
+
+
+
+Jöttem, édes ajkaidnak 
+
+Szent imáját csókolám le, 
+
+Mint virágidnak harmatját 
+
+Forró napnak lángszerelme. 
+
+
+
+Így folyjon bár végig élted: 
+
+Testvérek közt játszi csendben, 
+
+S ajkadon olvadjon össze 
+
+Hit, reménység és szerelem! 
+
+",19. század,kertben etelkéhez,rózsakertben testvérek közt ültél lányka nyári reggel szent imát rebegtek ajkid buzgalommal hű reménnyel jöttem édes ajkaidnak szent imáját csókolám le mint virágidnak harmatját forró napnak lángszerelme így folyjon bár végig élted testvérek közt játszi csendben s ajkadon olvadjon össze hit reménység és szerelem,kertben etelkéhez rózsakertben testvérek közt ültél lányka nyári reggel szent imát rebegtek ajkid buzgalommal hű reménnyel jöttem édes ajkaidnak szent imáját csókolám le mint virágidnak harmatját forró napnak lángszerelme így folyjon bár végig élted testvérek közt játszi csendben s ajkadon olvadjon össze hit reménység és szerelem,"['kert', 'etelk', 'rózsakert', 'testvér', 'közt', 'ül', 'lányka', 'nyári', 'reggel', 'szent', 'ima', 'rebeg', 'ajkid', 'buzgalom', 'hű', 'remény', 'jön', 'édes', 'ajkaid', 'szent', 'ima', 'csókolám', 'le', 'mint', 'virágid', 'harmat', 'forró', 'nap', 'lángszerelem', 'így', 'foly', 'bár', 'végig', 'él', 'testvér', 'közt', 'játszi', 'csend', 's', 'ajkadon', 'olvad', 'össze', 'hit', 'reménység', 'és', 'szerelem']","[-0.01066951  0.25138587  0.41381302  0.15911523 -0.11643995 -0.46004838
+  0.13913314  1.1527966  -0.4445978   0.307534   -0.09245583 -0.36379483
+  0.24101013  0.45527595  0.08159802 -0.12496793  0.9661331  -0.22627369
+ -0.54194987 -1.2682222   0.08903313  0.33603543  0.4008717  -0.7238564
+ -0.12289116 -0.06824385 -0.497498   -0.25806206 -0.14956573  0.38469467
+  0.27614862 -0.33256194  0.2173798  -0.6118737  -0.78766274  0.30774903
+  0.4548981  -0.39222488 -0.30328357 -0.69021225  0.46607104 -0.54196924
+ -0.45858234  0.46906355  0.6353269  -0.38218188  0.25233284 -0.24966986
+  0.00860654  0.33377263  0.14061943 -0.39228782 -0.12783603 -0.16642128
+ -0.43919024  0.01667942 -0.06550807 -0.41904405 -0.96639615 -0.21649809
+  0.51028407 -0.15985492  0.36462745  0.09452713 -0.49050704  0.7202753
+  0.16343175  0.29979122 -0.94620985  0.27977008 -0.03413611  0.04371563
+  0.31769302 -0.28593442  0.54533863  0.20051089  0.49458367  0.09818371
+ -1.2447792   0.39682114 -0.22666173  0.30891857 -1.2287523   0.5996156
+ -0.13447085  0.2037327   0.05792972  0.4024414   0.48343787  0.07638086
+  0.46296117  0.19753465 -0.01622297  0.4208001   1.4012603   0.8683393
+  0.34780845 -0.00466752 -0.27032176  0.0269173 ]",0.88954026
+7844,Kölcsey Ferenc,A KÖLTŐ [1],https://verskorpusz.elte-dh.hu/view.php?id=2343,"
+
+
+Két istenasszony, amidőn születtem, 
+
+Vitt hűs berkeidbe, Leto szent fia, 
+
+S most, mint örökre vidám grácia, 
+
+Szelíd tavaszban lengenek mellettem. 
+
+
+
+Egyik, kitől az égi lantot vettem, 
+
+Az édesen ömlő Harmonia; 
+
+Másik te vagy csendes Fantázia, 
+
+Ki rózsaleplet vígan vonsz felettem. 
+
+
+
+Amannak oltárt nyögdelő szelek, 
+
+És búsan ömlő csermely zúgásánál 
+
+Echónak ellenében szentelek. 
+
+
+
+Neked virító bükkjeim sátoránál, 
+
+Merengve hallván a Dryasokat, 
+
+Fűzök hajadba rózsalombokat. 
+
+",19. század,a költő,két istenasszony amidőn születtem vitt hűs berkeidbe leto szent fia s most mint örökre vidám grácia szelíd tavaszban lengenek mellettem egyik kitől az égi lantot vettem az édesen ömlő harmonia másik te vagy csendes fantázia ki rózsaleplet vígan vonsz felettem amannak oltárt nyögdelő szelek és búsan ömlő csermely zúgásánál echónak ellenében szentelek neked virító bükkjeim sátoránál merengve hallván a dryasokat fűzök hajadba rózsalombokat,a költő két istenasszony amidőn születtem vitt hűs berkeidbe leto szent fia s most mint örökre vidám grácia szelíd tavaszban lengenek mellettem egyik kitől az égi lantot vettem az édesen ömlő harmonia másik te vagy csendes fantázia ki rózsaleplet vígan vonsz felettem amannak oltárt nyögdelő szelek és búsan ömlő csermely zúgásánál echónak ellenében szentelek neked virító bükkjeim sátoránál merengve hallván a dryasokat fűzök hajadba rózsalombokat,"['a', 'költő', 'két', 'istenasszony', 'amidőn', 'születik', 'visz', 'hűs', 'berkeidbe', 'leto', 'szent', 'fia', 's', 'most', 'mint', 'örökre', 'vidám', 'grácia', 'szelíd', 'tavasz', 'lenge', 'mellette', 'egyik', 'ki', 'az', 'égi', 'lant', 'vesz', 'az', 'édes', 'ömlő', 'harmonia', 'másik', 'te', 'vagy', 'csendes', 'fantázia', 'ki', 'rózsaleplet', 'víg', 'vonsz', 'felette', 'aman', 'oltár', 'nyögdelő', 'szel', 'és', 'bús', 'ömlő', 'csermely', 'zúgás', 'echó', 'ellenében', 'szentel', 'neki', 'virító', 'bükkj', 'sátora', 'merengve', 'hallván', 'a', 'dryas', 'fűzök', 'hajad', 'rózsalombokat']","[-9.97246578e-02  2.25704476e-01  3.57664973e-01  2.80296594e-01
+ -1.15555428e-01 -5.36135375e-01  1.86308458e-01  9.19772387e-01
+ -5.93624949e-01  7.49439523e-02 -6.06336817e-02 -3.69839400e-01
+  8.62130895e-02  4.48496044e-01  2.07119942e-01 -4.89827618e-02
+  5.60618401e-01 -3.51450235e-01 -3.84023368e-01 -1.06085646e+00
+  5.92708960e-02  4.16711718e-01  4.40780908e-01 -6.67730451e-01
+ -1.78463191e-01  1.48484975e-01 -5.45931756e-01 -1.49210721e-01
+ -1.52713031e-01  3.83755028e-01  2.65949130e-01 -2.56605685e-01
+  1.13068141e-01 -4.19225067e-01 -7.53435314e-01  3.29257041e-01
+  4.24057931e-01 -2.08157986e-01 -2.19175905e-01 -6.78000212e-01
+  2.63257027e-01 -5.24402201e-01 -3.09076279e-01  3.67591560e-01
+  6.19499624e-01 -2.32770801e-01  7.69480467e-02 -1.57120034e-01
+  1.82166606e-01  3.17996621e-01  6.19389750e-02 -2.14892209e-01
+ -1.15845108e-03 -1.64953142e-01 -3.28164160e-01 -7.41411746e-02
+  1.03538744e-01 -3.30679566e-01 -7.42237508e-01 -6.44106343e-02
+  2.41071820e-01 -8.31811801e-02  3.15813422e-01 -8.00033882e-02
+ -2.65723825e-01  6.75442874e-01  9.63103920e-02  2.56784230e-01
+ -8.20915222e-01  3.84455353e-01 -2.44186800e-02  1.55881256e-01
+  3.06110710e-01 -2.84194261e-01  7.52167642e-01  3.57340388e-02
+  2.37626091e-01  1.92909479e-01 -9.25078809e-01  2.27040321e-01
+ -3.79432261e-01  1.33777916e-01 -9.17131007e-01  5.45072913e-01
+ -1.47117808e-01  2.27190495e-01  7.83383474e-02  2.70902663e-01
+  3.61650705e-01 -5.12413196e-02  4.65860069e-01  2.04030126e-01
+  5.24219014e-02  7.00867027e-02  1.28557742e+00  5.90311408e-01
+  1.08571291e-01 -1.91445783e-01 -2.29137912e-01  1.31369522e-02]",0.8892762
+9843,Reményik Sándor,Harangok találkozása,https://verskorpusz.elte-dh.hu/view.php?id=7235,"
+
+
+Dél volt. 
+
+Fénytelenül is fényes téli dél. 
+
+Romok, emlékek közt egy-egy 
+
+Örökké zöld levél. 
+
+Hallgattuk, ahogy a harangszó 
+
+Elindul Pestről és Budáról 
+
+S a Sziget szent csöndjében összeér. 
+
+Dél volt. Csodás 
+
+Harangtalálkozás. 
+
+Fénytelenül is fényes téli dél. 
+
+",20. század,harangok találkozása,dél volt fénytelenül is fényes téli dél romok emlékek közt egy egy örökké zöld levél hallgattuk ahogy a harangszó elindul pestről és budáról s a sziget szent csöndjében összeér dél volt csodás harangtalálkozás fénytelenül is fényes téli dél,harangok találkozása dél volt fénytelenül is fényes téli dél romok emlékek közt egy egy örökké zöld levél hallgattuk ahogy a harangszó elindul pestről és budáról s a sziget szent csöndjében összeér dél volt csodás harangtalálkozás fénytelenül is fényes téli dél,"['harang', 'találkozás', 'dél', 'van', 'fénytelen', 'is', 'fényes', 'téli', 'dél', 'rom', 'emlék', 'közt', 'egy', 'egy', 'örökké', 'zöld', 'levél', 'hallgat', 'ahogy', 'a', 'harangszó', 'elindul', 'pest', 'és', 'budá', 's', 'a', 'sziget', 'szent', 'csöndj', 'összeér', 'dél', 'van', 'csodás', 'harangtalálkozás', 'fénytelen', 'is', 'fényes', 'téli', 'dél']","[ 0.04757566  0.1907301   0.55831283  0.41171512 -0.0560056  -0.69080555
+  0.05921306  1.1071861  -0.31531    -0.00783031  0.14416727 -0.18113726
+ -0.1027763   0.66297436  0.30974293 -0.09021568  1.0264201   0.0650273
+ -0.8947241  -1.3833454   0.06535229  0.8232722   0.9224308  -0.6562736
+ -0.0414415   0.04660475 -0.5922189  -0.07225338 -0.10597309  0.2825828
+  0.24596699 -0.21735914  0.08584208 -0.46200532 -0.8978199   0.48345876
+  0.33867124 -0.31682277 -0.13232571 -1.013178    0.02051032 -0.37199038
+ -0.19975543  0.38288707  0.48334432 -0.22571354 -0.36289343 -0.23061645
+  0.15887855  0.31883174 -0.04616856 -0.5769077  -0.16982447 -0.3690914
+ -0.30687574 -0.3349702   0.19279231 -0.3479228  -0.6648563   0.46503884
+  0.6066611  -0.16711795  0.5134715  -0.07744585 -0.42809415  0.80532247
+  0.11399634  0.36463675 -1.1930053   0.41810337 -0.21034071  0.17941329
+  0.20081289 -0.4982106   0.68205565  0.03054325  0.82178783  0.08920047
+ -1.3025535   0.06924079 -0.5194697   0.22423622 -0.9852912   0.66484684
+ -0.19903578  0.49816543  0.09383307  0.31118992  0.35984707  0.1035192
+  0.47651166  0.11821865 -0.10080341  0.24314734  1.2679055   0.6645199
+  0.13796476 -0.34333318 -0.19972983  0.11449392]",0.8883604
+7924,Kölcsey Ferenc,KIVÁNSÁG,https://verskorpusz.elte-dh.hu/view.php?id=2263,"
+
+
+Boldog akit szent berek alkonyában, 
+
+Mint szelíd pásztort remegő Chitóne, 
+
+Lep meg a Múzsa, s magas érzelemmel 
+
+Tíburi dalt zeng. 
+
+
+
+Gyors enyészettel forog a jelenlét, 
+
+A dicső héroszt örök éj borítja, 
+
+Büszke márványán kihal a csudált név, 
+
+S fű lepi sírját. 
+
+
+
+Mint zefir vígan röpes a szelíd dal 
+
+A jövő kornak nevető virányin, 
+
+Zöld bokorban fúv deli nő keblére 
+
+Éteri kedvet. 
+
+
+
+Rózsa sírdombján koszorús pohárral 
+
+Ihletett kéztöl jut az énekesnek, 
+
+S nyúgoszik szentelt pora hűs lakában 
+
+Isteni álmot. 
+
+
+
+Adjad o Phoebus, nekem ezt jutalmúl 
+
+Majd sötét éjben ha világom elhúny, 
+
+Adj te míg élek szeretett leánykát 
+
+Cypris, ölelnem. 
+
+",19. század,kivánság,boldog akit szent berek alkonyában mint szelíd pásztort remegő chitóne lep meg a múzsa s magas érzelemmel tíburi dalt zeng gyors enyészettel forog a jelenlét a dicső héroszt örök éj borítja büszke márványán kihal a csudált név s fű lepi sírját mint zefir vígan röpes a szelíd dal a jövő kornak nevető virányin zöld bokorban fúv deli nő keblére éteri kedvet rózsa sírdombján koszorús pohárral ihletett kéztöl jut az énekesnek s nyúgoszik szentelt pora hűs lakában isteni álmot adjad o phoebus nekem ezt jutalmúl majd sötét éjben ha világom elhúny adj te míg élek szeretett leánykát cypris ölelnem,kivánság boldog akit szent berek alkonyában mint szelíd pásztort remegő chitóne lep meg a múzsa s magas érzelemmel tíburi dalt zeng gyors enyészettel forog a jelenlét a dicső héroszt örök éj borítja büszke márványán kihal a csudált név s fű lepi sírját mint zefir vígan röpes a szelíd dal a jövő kornak nevető virányin zöld bokorban fúv deli nő keblére éteri kedvet rózsa sírdombján koszorús pohárral ihletett kéztöl jut az énekesnek s nyúgoszik szentelt pora hűs lakában isteni álmot adjad o phoebus nekem ezt jutalmúl majd sötét éjben ha világom elhúny adj te míg élek szeretett leánykát cypris ölelnem,"['kivánság', 'boldog', 'aki', 'szent', 'ber', 'alkony', 'mint', 'szelíd', 'pásztor', 'remegő', 'chitóne', 'lep', 'meg', 'a', 'múzsa', 's', 'magas', 'érzelem', 'tíburi', 'dal', 'zeng', 'gyors', 'enyészet', 'forog', 'a', 'jelenlét', 'a', 'dicső', 'héroszt', 'örök', 'éj', 'borít', 'büszke', 'márvány', 'kihal', 'a', 'csudált', 'név', 's', 'fű', 'lep', 'sír', 'mint', 'zefir', 'víg', 'röpes', 'a', 'szelíd', 'dal', 'a', 'jövő', 'kor', 'nevető', 'virányin', 'zöld', 'bokor', 'fúv', 'deli', 'nő', 'kebl', 'éteri', 'kedv', 'rózsa', 'sírdomb', 'koszorús', 'pohár', 'ihletett', 'kéztöl', 'jut', 'az', 'énekes', 's', 'nyúgoszik', 'szentelt', 'por', 'hűs', 'laka', 'isteni', 'álom', 'adja', 'o', 'phoebus', 'én', 'ez', 'jutalmúl', 'majd', 'sötét', 'éj', 'ha', 'világ', 'elhúny', 'ad', 'te', 'míg', 'él', 'szeretett', 'leányka', 'cypris', 'ölel']","[-2.97039803e-02  2.19756410e-01  2.95393646e-01  2.17921659e-01
+ -9.25672139e-05 -4.39945370e-01  2.00372443e-01  1.07020271e+00
+ -5.10753751e-01  1.93795294e-01 -2.16464400e-02 -3.25097084e-01
+  1.05255783e-01  4.54413980e-01  1.19844496e-01 -7.80210122e-02
+  7.52662659e-01 -2.22872451e-01 -6.27533257e-01 -1.20533335e+00
+  1.47786960e-01  4.22432303e-01  4.68284905e-01 -5.39635360e-01
+ -6.74232543e-02 -4.52603996e-02 -4.68852967e-01 -1.66545212e-01
+ -1.27570301e-01  3.45036954e-01  2.41597265e-01 -2.13904917e-01
+  1.99588776e-01 -5.01819134e-01 -8.94517004e-01  3.10065955e-01
+  3.89856696e-01 -2.54016250e-01 -3.15224767e-01 -8.25486064e-01
+  2.97515422e-01 -4.57043588e-01 -4.40729469e-01  4.00141358e-01
+  5.40036738e-01 -3.79391253e-01  1.68793142e-01 -2.94781417e-01
+  1.07463665e-01  3.96251500e-01  1.37592130e-03 -3.06772918e-01
+ -8.26929733e-02 -2.27172986e-01 -4.19585109e-01 -9.25081819e-02
+  1.88981947e-02 -3.21615189e-01 -8.15290034e-01 -7.93432966e-02
+  4.73560184e-01 -1.20858088e-01  4.76725489e-01 -6.09883294e-02
+ -3.37230384e-01  7.92817473e-01  1.46646380e-01  3.10499519e-01
+ -1.12413144e+00  3.90934169e-01 -1.65447474e-01  1.81386411e-01
+  3.51935565e-01 -4.75586861e-01  6.76557004e-01  1.56466007e-01
+  5.84866285e-01  1.83707118e-01 -1.16304088e+00  3.28577876e-01
+ -3.58230203e-01  1.46863699e-01 -9.96094286e-01  6.00682139e-01
+ -2.38875508e-01  2.63297737e-01  2.03774273e-01  2.72850454e-01
+  4.62962359e-01 -2.27207341e-03  5.13447106e-01  2.50324637e-01
+  1.30411327e-01  2.91011065e-01  1.44222188e+00  6.65865481e-01
+  1.65232629e-01 -4.03209627e-02 -1.96903363e-01  1.09051935e-01]",0.88830996
+5539,Juhász Gyula,Arany estéje,https://verskorpusz.elte-dh.hu/view.php?id=8618,"
+
+
+Öreg, magyar szívéhez oly közel volt 
+
+Október ősze Margit szigetén, 
+
+Szemérmes fényű, fátylas, enyhe mennybolt, 
+
+Melyen a felhő kedves jövevény. 
+
+
+
+Öreg karosszék lett a réve néki, 
+
+Békés, dalos rév, hol ütemre megy 
+
+A búcsúzó idő, mely visszakéri 
+
+Az életet, mely hajszálon remeg. 
+
+
+
+S elszunnyadóban, hűvös délutánon, 
+
+Míg gémberedő ujja a gitáron, 
+
+Elébe toppan Toldi és Piroska: 
+
+
+
+Húnyt ifjúsága és hantolt szerelme, 
+
+Az édes és bús vágyak zöngedelme 
+
+S lassan lejár a hamvas homokóra. 
+
+",20. század,arany estéje,öreg magyar szívéhez oly közel volt október ősze margit szigetén szemérmes fényű fátylas enyhe mennybolt melyen a felhő kedves jövevény öreg karosszék lett a réve néki békés dalos rév hol ütemre megy a búcsúzó idő mely visszakéri az életet mely hajszálon remeg s elszunnyadóban hűvös délutánon míg gémberedő ujja a gitáron elébe toppan toldi és piroska húnyt ifjúsága és hantolt szerelme az édes és bús vágyak zöngedelme s lassan lejár a hamvas homokóra,arany estéje öreg magyar szívéhez oly közel volt október ősze margit szigetén szemérmes fényű fátylas enyhe mennybolt melyen a felhő kedves jövevény öreg karosszék lett a réve néki békés dalos rév hol ütemre megy a búcsúzó idő mely visszakéri az életet mely hajszálon remeg s elszunnyadóban hűvös délutánon míg gémberedő ujja a gitáron elébe toppan toldi és piroska húnyt ifjúsága és hantolt szerelme az édes és bús vágyak zöngedelme s lassan lejár a hamvas homokóra,"['arany', 'este', 'öreg', 'magyar', 'szív', 'oly', 'közel', 'van', 'október', 'ősz', 'margit', 'sziget', 'szemérmes', 'fényű', 'fátylas', 'enyhe', 'mennybolt', 'mely', 'a', 'felhő', 'kedves', 'jövevény', 'öreg', 'karosszék', 'lesz', 'a', 'réve', 'néki', 'békés', 'dalos', 'rév', 'hol', 'ütem', 'megy', 'a', 'búcsúzó', 'idő', 'mely', 'visszakér', 'az', 'élet', 'mely', 'hajszál', 'remeg', 's', 'elszunnyadó', 'hűvös', 'délután', 'míg', 'gémberedő', 'ujj', 'a', 'gitár', 'elébe', 'toppan', 'toldi', 'és', 'piroska', 'húnyt', 'ifjúság', 'és', 'hantolt', 'szerelem', 'az', 'édes', 'és', 'bús', 'vágy', 'zöngedelem', 's', 'lassú', 'lejár', 'a', 'hamvas', 'homokóra']","[ 0.14852212  0.09013207  0.3734832   0.05697151 -0.04826052 -0.45560893
+  0.18470874  1.1348047  -0.35143283 -0.0107072   0.15529853 -0.24044894
+  0.03781631  0.5704971   0.2283517  -0.10300851  0.7445931  -0.0350287
+ -0.75707847 -1.1420627   0.0026839   0.53681475  0.5318972  -0.5966101
+ -0.01402168  0.15553297 -0.49859506 -0.16785504 -0.05081515  0.38906378
+  0.14397712 -0.30977476  0.07570112 -0.53289187 -0.8264454   0.34776786
+  0.3611182  -0.29134503 -0.09884252 -0.9486547   0.11842565 -0.37295038
+ -0.200454    0.5311811   0.6768372  -0.2224973   0.00583181 -0.26214528
+  0.05155053  0.42605942  0.07823234 -0.44238636 -0.06184331 -0.18098584
+ -0.52445585 -0.2590917   0.07731011 -0.36780694 -0.8063188   0.06264563
+  0.23164703  0.00240424  0.60400444  0.1323802  -0.300783    0.6416687
+  0.08520679  0.35939518 -0.9613105   0.4686911  -0.00401077  0.21785037
+  0.2470811  -0.46966165  0.6805716   0.09668892  0.56782633  0.09238742
+ -1.0811008   0.31955785 -0.39831573  0.08422543 -0.89735425  0.538041
+ -0.29552117  0.33567747  0.24347211  0.31594446  0.2924257   0.10229945
+  0.55202127  0.13929552  0.03233654  0.2664793   1.3518143   0.72748137
+  0.19355065 -0.02534677 -0.13103873  0.13176629]",0.8880068
+6596,Kaffka Margit,HIMNUSZ,https://verskorpusz.elte-dh.hu/view.php?id=7802,"
+
+
+Ím harsonaszóval riad a reggel, 
+
+- Szűzi, gyönyörű dalia ő, 
+
+Harchercege, jő sugárseregekkel, 
+
+Hullámkék palástján fény a redő, 
+
+Ránknevet tág aranyszemekkel... 
+
+Ó, áldott, áldott! 
+
+Újnak mutatja a világot. 
+
+
+
+Jöjj távoli balzsamokkal, 
+
+Jöjj, dús, rakott kosarakkal, 
+
+Szép hajóid tülkölve öntsék 
+
+A szigetek aranygyümölcsét! 
+
+Te vagy a gazdag bárkás! 
+
+Te vagy az üde kiáltás! 
+
+- Itt egy megsarcolt, inséges város, 
+
+Minden utcája romos, halálos. 
+
+
+
+Hős istenkakas, sugártarajas! 
+
+Kiáltsd fel szívem sok zegzugos házát, 
+
+Verd dobra, mi bennem multas, avas, 
+
+Csináljunk egyszer még tabula rasát! 
+
+- Mosd ki a hullákat friss tengerárral, 
+
+Temessek tegnapot únt kegyelettel, 
+
+Tanuljak repdesni növendék-szárnnyal, 
+
+Utólszor, egyetlenegyszer!... 
+
+Ó, gyermeki reggel! ó isteni reggel! 
+
+",20. század,himnusz,ím harsonaszóval riad a reggel szűzi gyönyörű dalia ő harchercege jő sugárseregekkel hullámkék palástján fény a redő ránknevet tág aranyszemekkel ó áldott áldott újnak mutatja a világot jöjj távoli balzsamokkal jöjj dús rakott kosarakkal szép hajóid tülkölve öntsék a szigetek aranygyümölcsét te vagy a gazdag bárkás te vagy az üde kiáltás itt egy megsarcolt inséges város minden utcája romos halálos hős istenkakas sugártarajas kiáltsd fel szívem sok zegzugos házát verd dobra mi bennem multas avas csináljunk egyszer még tabula rasát mosd ki a hullákat friss tengerárral temessek tegnapot únt kegyelettel tanuljak repdesni növendék szárnnyal utólszor egyetlenegyszer ó gyermeki reggel ó isteni reggel,himnusz ím harsonaszóval riad a reggel szűzi gyönyörű dalia ő harchercege jő sugárseregekkel hullámkék palástján fény a redő ránknevet tág aranyszemekkel ó áldott áldott újnak mutatja a világot jöjj távoli balzsamokkal jöjj dús rakott kosarakkal szép hajóid tülkölve öntsék a szigetek aranygyümölcsét te vagy a gazdag bárkás te vagy az üde kiáltás itt egy megsarcolt inséges város minden utcája romos halálos hős istenkakas sugártarajas kiáltsd fel szívem sok zegzugos házát verd dobra mi bennem multas avas csináljunk egyszer még tabula rasát mosd ki a hullákat friss tengerárral temessek tegnapot únt kegyelettel tanuljak repdesni növendék szárnnyal utólszor egyetlenegyszer ó gyermeki reggel ó isteni reggel,"['himnusz', 'ím', 'harsonaszó', 'riad', 'a', 'reggel', 'szűzi', 'gyönyörű', 'dalia', 'ő', 'harcherceg', 'jő', 'sugársereg', 'hullámkék', 'palást', 'fény', 'a', 'redő', 'ránknév', 'tág', 'aranyszem', 'ó', 'áldott', 'áldott', 'új', 'mutat', 'a', 'világ', 'jöj', 'távoli', 'balzsam', 'jöjj', 'dús', 'rakott', 'kosar', 'szép', 'hajóid', 'tülkölve', 'önt', 'a', 'sziget', 'aranygyümölcs', 'te', 'vagy', 'a', 'gazdag', 'bárkás', 'te', 'vagy', 'az', 'üde', 'kiáltás', 'itt', 'egy', 'megsarcolt', 'inséges', 'város', 'minden', 'utca', 'romos', 'halálos', 'hős', 'istenkakas', 'sugártarajas', 'kiálts', 'fel', 'szív', 'sok', 'zegzugos', 'ház', 'ver', 'dob', 'mi', 'én', 'multas', 'avas', 'csinál', 'egyszer', 'még', 'tabula', 'ras', 'mos', 'ki', 'a', 'hullá', 'friss', 'tengerár', 'temet', 'tegnap', 'únt', 'kegyelet', 'tanul', 'repdes', 'növendék', 'szárny', 'utólszor', 'egyetlenegy', 'ó', 'gyermeki', 'reggel', 'ó', 'isteni', 'reggel']","[-0.1144084   0.08321762  0.32882434  0.11984131 -0.16123538 -0.46339098
+  0.13839507  0.8860039  -0.3908685   0.02222989 -0.07070743 -0.2451631
+  0.11536818  0.5123295  -0.0482195  -0.04702108  0.5513475  -0.06380063
+ -0.47916332 -1.0062951   0.12645099  0.3062192   0.57565266 -0.65580535
+  0.05588625  0.09868599 -0.4267017  -0.0188693  -0.1226138   0.21369426
+  0.27728862 -0.18338953  0.11838322 -0.45574415 -0.64080536  0.3607842
+  0.3084654  -0.28594762 -0.18378136 -0.75102     0.06358884 -0.46534148
+ -0.24969262  0.21064094  0.43735367 -0.39059922 -0.03609588 -0.34554392
+  0.18053065  0.26217467  0.09562545 -0.16541246 -0.01371205 -0.26952028
+ -0.19919008 -0.25862223  0.07429109 -0.37207457 -0.67927915  0.08988197
+  0.21804377 -0.2299764   0.4563207  -0.07088947 -0.44138137  0.5985285
+ -0.09861702  0.2265006  -0.926372    0.3943136  -0.1033857   0.12309566
+  0.2868024  -0.31963867  0.81468165  0.03505056  0.455032    0.15837468
+ -1.0061946   0.2870979  -0.3777946   0.13526064 -0.8664694   0.609663
+ -0.17419219  0.2624604   0.07922639  0.22476915  0.20077994  0.02938663
+  0.40996847  0.08756672  0.2681983   0.04399998  1.0682487   0.49415722
+  0.07202899 -0.08727784 -0.15419768  0.05999301]",0.88760394
+6406,Juhász Gyula,Szomorú Friss István,https://verskorpusz.elte-dh.hu/view.php?id=9471,"
+
+
+Öreg szemek. Magyar tájra néznek, 
+
+Melyen némán szállanak az évek, 
+
+Melyen ősz van, magyar bánat ősze, 
+
+Szívem néki régi ösmerőse. 
+
+Jól ösmerem kendet is, vén szittyám, 
+
+Szomorú Friss István. 
+
+
+
+Makrapipa, benne szűzdohány ég. 
+
+Füstje száll, mint múltakból az árnyék. 
+
+Régi árnyak árván gomolyognak, 
+
+Öreg estvék, fiatal halottak. 
+
+Hej, valaki a sötétbe kinn vár, 
+
+Szomorú Friss István. 
+
+
+
+Régi nóták kezdenek halkulni, 
+
+Régi álmok csöndesen fakulni, 
+
+Régi szemek tűnt napokba néznek: 
+
+Álom, álom, rossz álom az élet. 
+
+Mostan ébred tűnt élete sírján 
+
+Szomorú Friss István. 
+
+",20. század,szomorú friss istván,öreg szemek magyar tájra néznek melyen némán szállanak az évek melyen ősz van magyar bánat ősze szívem néki régi ösmerőse jól ösmerem kendet is vén szittyám szomorú friss istván makrapipa benne szűzdohány ég füstje száll mint múltakból az árnyék régi árnyak árván gomolyognak öreg estvék fiatal halottak hej valaki a sötétbe kinn vár szomorú friss istván régi nóták kezdenek halkulni régi álmok csöndesen fakulni régi szemek tűnt napokba néznek álom álom rossz álom az élet mostan ébred tűnt élete sírján szomorú friss istván,szomorú friss istván öreg szemek magyar tájra néznek melyen némán szállanak az évek melyen ősz van magyar bánat ősze szívem néki régi ösmerőse jól ösmerem kendet is vén szittyám szomorú friss istván makrapipa benne szűzdohány ég füstje száll mint múltakból az árnyék régi árnyak árván gomolyognak öreg estvék fiatal halottak hej valaki a sötétbe kinn vár szomorú friss istván régi nóták kezdenek halkulni régi álmok csöndesen fakulni régi szemek tűnt napokba néznek álom álom rossz álom az élet mostan ébred tűnt élete sírján szomorú friss istván,"['szomorú', 'friss', 'istván', 'öreg', 'szem', 'magyar', 'táj', 'néz', 'mely', 'néma', 'szálla', 'az', 'év', 'mely', 'ősz', 'van', 'magyar', 'bánat', 'ősz', 'szív', 'néki', 'régi', 'ösmerős', 'jól', 'ösmer', 'kend', 'is', 'vén', 'szittya', 'szomorú', 'friss', 'istván', 'makrapipa', 'ő', 'szűzdohány', 'ég', 'füst', 'száll', 'mint', 'múlt', 'az', 'árnyék', 'régi', 'árny', 'árván', 'gomolyog', 'öreg', 'estve', 'fiatal', 'halott', 'hej', 'valaki', 'a', 'sötét', 'kinn', 'vár', 'szomorú', 'friss', 'istván', 'régi', 'nóta', 'kezd', 'halkul', 'régi', 'álom', 'csöndes', 'fakul', 'régi', 'szem', 'tűnik', 'nap', 'néz', 'álom', 'álom', 'rossz', 'álom', 'az', 'élet', 'mostan', 'ébred', 'tűnik', 'élet', 'sírj', 'szomorú', 'friss', 'istván']","[-0.12768528  0.01386229  0.49355808 -0.0462075  -0.30853578 -0.60660934
+  0.21982573  1.0175707  -0.3059099   0.04353971  0.1207244  -0.20639093
+  0.13070321  0.71598476  0.23430197 -0.09591345  0.973306    0.3342084
+ -0.94288653 -1.5366396   0.01000242  0.6353672   0.90903896 -1.0198774
+  0.05206571  0.2829482  -0.2869747  -0.14799367 -0.24289237  0.287114
+  0.23866582 -0.45603326  0.11775097 -0.69910955 -0.72491765  0.3286617
+  0.2690264  -0.56361556 -0.23975669 -1.0355142   0.09731738 -0.5021398
+ -0.26332343  0.30557576  0.73029333 -0.34591746  0.01772202 -0.484194
+  0.03357942  0.39388886  0.33563438 -0.53192556 -0.11729917 -0.09993063
+ -0.48536283 -0.32861552  0.10883633 -0.54571784 -0.899196    0.2037453
+  0.33857682 -0.04048796  0.5043536   0.03567223 -0.44772267  0.9342294
+ -0.14578663  0.43111718 -1.3248546   0.67609286 -0.01889386  0.3654014
+  0.40557346 -0.36537188  0.985581    0.08206384  0.6930795   0.00869784
+ -1.6607219   0.28034115 -0.7354557   0.27320588 -1.4462779   0.68570215
+ -0.28486884  0.34908897  0.0831715   0.39813298  0.3896638   0.15821324
+  0.5445955   0.05306483 -0.01132556  0.23474585  1.6733434   0.7436099
+  0.44536448 -0.10140275 -0.2210683  -0.07177495]",0.8868378
+2006,Babits Mihály,Erdély,https://verskorpusz.elte-dh.hu/view.php?id=9899,"
+
+
+Rólad álmodtam, Erdély, 
+
+kamasz koromban, Erdély, 
+
+messzirül süvegeltek 
+
+hegyek és fejedelmek. 
+
+S ki voltál könyvem, Erdély, 
+
+ezeregyéjem, Erdély, 
+
+lettél ifjonti házam 
+
+és tanuló lakásom. 
+
+Három nagy évig, Erdély, 
+
+laktam földedet, Erdély, 
+
+ettem kürtös kalácsát 
+
+s a tordai pogácsát. 
+
+Ismertem színed, Erdély, 
+
+tündérszín őszöd, Erdély, 
+
+üveg eged metélő 
+
+csúcsaid gyémánt élét. 
+
+Most versbe szállok, Erdély, 
+
+az első hírre, Erdély, 
+
+hogy varázsod határát 
+
+sorompók el nem állják. 
+
+Öreg pilóta, Erdély, 
+
+ül így gépébe, Erdély, 
+
+mégegyszer ifjúsága 
+
+tájain szállni vágyva... 
+
+",20. század,erdély,rólad álmodtam erdély kamasz koromban erdély messzirül süvegeltek hegyek és fejedelmek s ki voltál könyvem erdély ezeregyéjem erdély lettél ifjonti házam és tanuló lakásom három nagy évig erdély laktam földedet erdély ettem kürtös kalácsát s a tordai pogácsát ismertem színed erdély tündérszín őszöd erdély üveg eged metélő csúcsaid gyémánt élét most versbe szállok erdély az első hírre erdély hogy varázsod határát sorompók el nem állják öreg pilóta erdély ül így gépébe erdély mégegyszer ifjúsága tájain szállni vágyva,erdély rólad álmodtam erdély kamasz koromban erdély messzirül süvegeltek hegyek és fejedelmek s ki voltál könyvem erdély ezeregyéjem erdély lettél ifjonti házam és tanuló lakásom három nagy évig erdély laktam földedet erdély ettem kürtös kalácsát s a tordai pogácsát ismertem színed erdély tündérszín őszöd erdély üveg eged metélő csúcsaid gyémánt élét most versbe szállok erdély az első hírre erdély hogy varázsod határát sorompók el nem állják öreg pilóta erdély ül így gépébe erdély mégegyszer ifjúsága tájain szállni vágyva,"['erdély', 'róla', 'álmodik', 'erdély', 'kamasz', 'kor', 'erdély', 'messzirül', 'süvegel', 'hegy', 'és', 'fejedelem', 's', 'ki', 'van', 'könyv', 'erdély', 'ezeregyéjem', 'erdély', 'lesz', 'ifjonti', 'ház', 'és', 'tanuló', 'lakás', 'három', 'nagy', 'év', 'erdély', 'lakik', 'föld', 'erdély', 'eszik', 'kürtös', 'kalács', 's', 'a', 'tordai', 'pogácsa', 'ismer', 'szín', 'erdély', 'tündérszín', 'őszöd', 'erdély', 'üveg', 'eged', 'metélő', 'csúcs', 'gyémánt', 'él', 'most', 'vers', 'száll', 'erdély', 'az', 'első', 'hír', 'erdély', 'hogy', 'varázsod', 'határ', 'sorompó', 'el', 'nem', 'áll', 'öreg', 'pilóta', 'erdély', 'ül', 'így', 'gép', 'erdély', 'mégegyszer', 'ifjúság', 'táj', 'száll', 'vágyva']","[-0.15312196  0.12658362  0.4523669   0.16326194 -0.22117698 -0.6994709
+  0.01101843  0.98111844 -0.51102424 -0.11944717 -0.06451347 -0.3747239
+  0.09214595  0.72565335  0.30386335 -0.30492994  0.5575106  -0.0384586
+ -0.51617336 -1.1054455   0.07635615  0.40432388  0.685355   -0.54585075
+  0.06190283  0.1383629  -0.51835513 -0.10495327 -0.15804861  0.10700544
+  0.4092236  -0.16995302  0.21292596 -0.41502252 -0.5552948   0.5823294
+  0.27647328 -0.11678787 -0.14147837 -0.81414366  0.19041686 -0.32147926
+ -0.18424968  0.12298235  0.52434313 -0.26073176 -0.27877924 -0.40908659
+ -0.02801572  0.18082297  0.25044292 -0.3576293  -0.18403308 -0.33050975
+ -0.18581343 -0.39292437  0.07146619 -0.42182723 -0.56739277  0.08591156
+  0.24771011 -0.07945061  0.56767154 -0.02413508 -0.42516968  0.5746793
+ -0.00509348  0.19021648 -0.8917927   0.47573066 -0.06940044  0.2831458
+  0.11946584 -0.0329128   0.9123659  -0.0196487   0.2970277   0.10573651
+ -1.0508051   0.25788644 -0.42583036 -0.00573762 -0.96266437  0.61040926
+ -0.28587762  0.23920152  0.14438814  0.23681533  0.2770169   0.01840196
+  0.5180918   0.20173112  0.2784107   0.2060646   1.2052602   0.60304147
+  0.16685867 -0.11115036 -0.1606357   0.04343487]",0.88662124
+659,Ady Endre,"HŰVÖSVÖLGYEMBŐL SEBTEN, ROHANÓN",https://verskorpusz.elte-dh.hu/view.php?id=1336,"
+
+
+Tavasz-nap: megint megcsillogtatok, 
+
+Havukat a hegyek csobolták 
+
+S úgy léptetek, mint tarka csillagok, 
+
+Mint színes angyal-csordák. 
+
+
+
+Hüvösvölgyemből sebten, rohanón 
+
+Tüntetek elébem, 
+
+Tarkán, asszonyosan, széditőn, 
+
+Rejtetten Tavasz blúzaiba, 
+
+Nyugtalanul s negéden. 
+
+
+
+Szoknyásak, megint megcsillogtatok, 
+
+Hajh, hány tavaszkor csillogtatok meg már? 
+
+S hajh, hány tavaszkor csillogtok ti meg még? 
+
+
+
+Ilyenkor mindig mintha legény lennék 
+
+Újra és újra, 
+
+Előttem egy sereg öreg szatír 
+
+Tavaszi sípját fujja. 
+
+
+
+Kocsim röpül, új és új asszonyok, 
+
+Süt a februári Nap: 
+
+Óh, asszonyok, be megcsillogtatok. 
+
+",20. század,hűvösvölgyemből sebten rohanón,tavasz nap megint megcsillogtatok havukat a hegyek csobolták s úgy léptetek mint tarka csillagok mint színes angyal csordák hüvösvölgyemből sebten rohanón tüntetek elébem tarkán asszonyosan széditőn rejtetten tavasz blúzaiba nyugtalanul s negéden szoknyásak megint megcsillogtatok hajh hány tavaszkor csillogtatok meg már s hajh hány tavaszkor csillogtok ti meg még ilyenkor mindig mintha legény lennék újra és újra előttem egy sereg öreg szatír tavaszi sípját fujja kocsim röpül új és új asszonyok süt a februári nap óh asszonyok be megcsillogtatok,hűvösvölgyemből sebten rohanón tavasz nap megint megcsillogtatok havukat a hegyek csobolták s úgy léptetek mint tarka csillagok mint színes angyal csordák hüvösvölgyemből sebten rohanón tüntetek elébem tarkán asszonyosan széditőn rejtetten tavasz blúzaiba nyugtalanul s negéden szoknyásak megint megcsillogtatok hajh hány tavaszkor csillogtatok meg már s hajh hány tavaszkor csillogtok ti meg még ilyenkor mindig mintha legény lennék újra és újra előttem egy sereg öreg szatír tavaszi sípját fujja kocsim röpül új és új asszonyok süt a februári nap óh asszonyok be megcsillogtatok,"['hűvösvölgyem', 'sebt', 'rohanón', 'tavasz', 'nap', 'megint', 'megcsillogtat', 'havukat', 'a', 'hegy', 'csobol', 's', 'úgy', 'lépte', 'mint', 'tarka', 'csillag', 'mint', 'színes', 'angyal', 'csorda', 'hüvösvölgyem', 'sebt', 'rohanón', 'tüntet', 'elébem', 'tarka', 'asszonyos', 'széditő', 'rejtett', 'tavasz', 'blúz', 'nyugtalan', 's', 'negéd', 'szoknyás', 'megint', 'megcsillogtat', 'hajh', 'hány', 'tavasz', 'csillogtat', 'meg', 'már', 's', 'hajh', 'hány', 'tavasz', 'csillog', 'ti', 'meg', 'még', 'ilyenkor', 'mindig', 'mintha', 'legény', 'lesz', 'újra', 'és', 'újra', 'előtte', 'egy', 'sereg', 'öreg', 'szatír', 'tavaszi', 'síp', 'fujja', 'kocsi', 'röpül', 'új', 'és', 'új', 'asszony', 'süt', 'a', 'februári', 'nap', 'óh', 'asszony', 'be', 'megcsillogtat']","[-1.9078824e-01  1.8352826e-01  4.3523562e-01  1.3547319e-01
+ -2.3387402e-01 -5.0661987e-01  4.5445137e-02  1.0791892e+00
+ -3.8551009e-01  9.7852826e-02 -1.0021552e-02 -2.8119877e-01
+  9.1610320e-02  6.1124521e-01  1.9349343e-01 -2.1752635e-01
+  6.0955185e-01  2.4220385e-02 -7.5799859e-01 -1.2206547e+00
+  5.7199687e-02  3.2636964e-01  8.1911021e-01 -5.9365189e-01
+  1.3438299e-02  1.3793813e-01 -4.3321401e-01 -9.7550958e-02
+  6.1001290e-02  2.5447756e-01  1.1330878e-01 -1.8059146e-01
+  9.0425670e-02 -4.4300660e-01 -6.6570032e-01  1.9241454e-01
+  4.4125435e-01 -4.5960733e-01 -4.1102955e-01 -6.6383612e-01
+  1.8794419e-01 -3.4269366e-01 -2.6324376e-01  4.6995065e-01
+  5.7438439e-01 -3.0781066e-01 -7.5074448e-04 -4.1548204e-01
+  5.9859231e-02  2.7556551e-01  2.8348738e-01 -2.5210524e-01
+ -1.5402207e-01 -3.1668377e-01 -3.5277402e-01 -3.0395958e-01
+ -6.6566570e-03 -4.4651768e-01 -5.5079395e-01  1.5315814e-01
+  3.3284134e-01 -2.1422775e-01  4.0380198e-01  4.5371991e-02
+ -2.7158743e-01  4.7442999e-01  3.4530353e-02  2.8525198e-01
+ -1.0352430e+00  4.5723793e-01 -1.4165123e-01  9.7754329e-02
+  2.5819638e-01 -2.9459411e-01  5.3240126e-01  1.4252934e-01
+  8.2754916e-01 -2.2023663e-02 -1.1304896e+00  3.0978048e-01
+ -5.2259868e-01  1.9979374e-01 -9.3992430e-01  5.2071881e-01
+ -2.7152687e-01  2.5960165e-01  2.2501315e-03  3.4841582e-01
+  4.4890752e-01  1.5684973e-01  6.4597046e-01  1.6602790e-01
+ -8.3611049e-02  2.0772660e-01  1.2615820e+00  6.8844062e-01
+  1.5189156e-01  7.4442387e-02 -5.2742541e-02  5.0486397e-02]",0.886401
+7958,Kölcsey Ferenc,SZÉP ERDÉLY...,https://verskorpusz.elte-dh.hu/view.php?id=2259,"
+
+
+Szép Erdély barna fürtű 
+
+Leánya, hű anyám, 
+
+Tekints az égi lakból 
+
+Még egyszer vissza rám. 
+
+Im elhagyott hazádon 
+
+Pusztúlat átka leng; 
+
+Erdély ledőlt, s fölötte 
+
+Fiad keserve zeng. 
+
+",19. század,szép erdély,szép erdély barna fürtű leánya hű anyám tekints az égi lakból még egyszer vissza rám im elhagyott hazádon pusztúlat átka leng erdély ledőlt s fölötte fiad keserve zeng,szép erdély szép erdély barna fürtű leánya hű anyám tekints az égi lakból még egyszer vissza rám im elhagyott hazádon pusztúlat átka leng erdély ledőlt s fölötte fiad keserve zeng,"['szép', 'erdély', 'szép', 'erdély', 'barna', 'fürtű', 'leány', 'hű', 'anya', 'tekints', 'az', 'égi', 'lak', 'még', 'egyszer', 'vissza', 'rá', 'im', 'elhagyott', 'hazád', 'pusztúlat', 'átok', 'leng', 'erdély', 'ledől', 's', 'fölött', 'fiad', 'keserve', 'zeng']","[-2.6290414e-01  1.3320975e-01  4.7267091e-01  2.1638098e-01
+ -3.8873163e-01 -5.1062810e-01  4.2268756e-01  1.1023437e+00
+ -7.4259263e-01  1.6541602e-01 -2.0913135e-01 -3.0071160e-01
+  4.1577619e-01  5.8534515e-01  1.6019745e-01  1.3176508e-01
+  8.1295866e-01 -4.0963256e-01 -4.7985592e-01 -1.3172182e+00
+  1.6054176e-01  5.0205833e-01  6.6608715e-01 -7.9557210e-01
+ -1.5162878e-01  1.2256406e-01 -3.4828171e-01 -2.3424266e-01
+ -2.0359597e-01  3.5048723e-01  2.0017275e-01 -3.8755128e-01
+  3.0589306e-01 -5.7372242e-01 -6.4280188e-01  3.0960312e-01
+  5.4861456e-01 -4.3970734e-01 -2.4492995e-01 -5.2800405e-01
+  2.3662852e-01 -6.3021481e-01 -3.7905052e-01  1.9745271e-01
+  9.4162083e-01 -4.3301508e-01  6.0990032e-02 -3.2271916e-01
+  2.3362118e-01  1.9580992e-01  3.8511660e-02 -1.6731332e-01
+ -7.8461856e-02 -3.5924217e-01 -3.0591425e-01 -6.9836281e-02
+ -3.9817180e-02 -5.6465924e-01 -8.1910896e-01 -4.8847612e-02
+  3.2323828e-01 -1.5888353e-01  4.6576002e-01  2.1398846e-02
+ -4.6043092e-01  7.7479243e-01 -1.3622104e-01  2.9427707e-01
+ -9.0486032e-01  4.3400806e-01  7.7626307e-04  2.2914515e-01
+  2.9101211e-01 -2.8080887e-01  7.7757782e-01  1.6037780e-01
+  4.8683187e-01  1.9896092e-01 -1.2753417e+00  3.6274984e-01
+ -4.7631511e-01  1.1383799e-01 -1.3168633e+00  7.6833361e-01
+ -3.6638245e-01  2.4365334e-02 -3.0448020e-02  2.6105741e-01
+  3.5238221e-01 -5.5717722e-02  5.0232387e-01  7.8534007e-02
+  6.3736305e-02  3.2259205e-01  1.4118892e+00  5.0975150e-01
+  5.6106371e-01 -1.6449763e-01 -1.6343899e-01 -1.0916436e-01]",0.8863121
+1588,Arany János,ISTVÁN ÖRÖKJE,https://verskorpusz.elte-dh.hu/view.php?id=62,"
+
+
+Az időket zengem én, és az idők apját, 
+
+Teliteljes fényiben a dicsőség napját. 
+
+Vajha késő énekem egy Józsua lenne! 
+
+Megállítná e napot, mielőtt lemenne. 
+
+
+
+Üle István szent király fejedelmi székén, 
+
+A soknyelvű nemzetet birja vala békén;... 
+
+",19. század,istván örökje,az időket zengem én és az idők apját teliteljes fényiben a dicsőség napját vajha késő énekem egy józsua lenne megállítná e napot mielőtt lemenne üle istván szent király fejedelmi székén a soknyelvű nemzetet birja vala békén,istván örökje az időket zengem én és az idők apját teliteljes fényiben a dicsőség napját vajha késő énekem egy józsua lenne megállítná e napot mielőtt lemenne üle istván szent király fejedelmi székén a soknyelvű nemzetet birja vala békén,"['istván', 'örökje', 'az', 'idő', 'zeng', 'én', 'és', 'az', 'idő', 'apa', 'teliteljes', 'fényi', 'a', 'dicsőség', 'nap', 'vajha', 'késő', 'ének', 'egy', 'józsua', 'lesz', 'megállít', 'e', 'nap', 'mielőtt', 'lemegy', 'üle', 'istván', 'szent', 'király', 'fejedelmi', 'szék', 'a', 'soknyelvű', 'nemzet', 'bir', 'vala', 'béke']","[-4.4278336e-01  1.4294027e-01  4.9078393e-01 -3.1651722e-03
+ -1.4050972e-02 -7.6850015e-01  1.2578470e-02  1.0956948e+00
+ -4.4852829e-01 -4.8481807e-01 -1.0795595e-01 -4.5200428e-01
+  9.8570861e-02  7.0809287e-01  1.9519897e-01  6.0350792e-03
+  7.0184064e-01  5.8743406e-02 -4.5455500e-01 -1.2717294e+00
+ -3.6844630e-03  2.4889261e-01  5.5219585e-01 -6.9697607e-01
+  8.2874931e-02  2.3033997e-01 -5.4847556e-01 -2.1989745e-01
+ -1.2778302e-01  1.1334674e-01  2.2561274e-01 -1.0118701e-01
+  2.0679864e-01 -5.0198388e-01 -6.7357880e-01  6.4786780e-01
+  2.9249179e-01 -1.8730885e-01 -3.4039706e-02 -8.5285109e-01
+  5.1665974e-01 -5.0717241e-01 -6.7869771e-01  2.9419994e-01
+  6.2060881e-01 -3.5734943e-01 -1.2591186e-01 -6.6864812e-01
+  1.3503952e-01  2.5298402e-01  4.3363833e-01 -4.7664326e-01
+ -3.9332241e-01 -3.0962980e-01 -4.0523421e-02 -3.8768917e-01
+  3.7908636e-02 -5.0685734e-01 -4.9491781e-01 -2.4102734e-02
+  4.9369618e-02 -6.0897928e-02  8.5233337e-01 -4.2708736e-02
+ -4.5472884e-01  1.0325317e+00  2.3338895e-02  6.0086753e-02
+ -8.0141413e-01  7.6738858e-01 -5.1165234e-02  2.3275912e-01
+  1.2065449e-01  3.9479475e-02  1.0633595e+00 -2.0411003e-02
+  1.7702937e-01  1.3577785e-01 -1.0780586e+00  3.4819898e-01
+ -5.7163703e-01 -7.3813912e-03 -1.0746568e+00  6.1769533e-01
+ -2.2439465e-01  4.7740409e-01  2.6956186e-01  1.4671554e-01
+  4.4897160e-01 -6.1473005e-02  4.8525313e-01  4.3410552e-01
+  4.6006277e-01  2.6641402e-01  1.3631122e+00  7.7942652e-01
+  2.5082865e-01 -7.3932658e-04 -5.8645052e-01  2.9764050e-01]",0.88591313
+11796,Tóth Árpád,ESTE,https://verskorpusz.elte-dh.hu/view.php?id=686,"
+
+
+Öregeste ódivatu költők 
+
+Bordalait sorra olvasom, 
+
+Agg betűk, mint nemes, vén szőlőtők, 
+
+Húzódnak a sárga papiron. 
+
+Lugasoknak fűszeres árnyéka 
+
+Fakó írás mögül rámlehel, 
+
+Ősmámorok édes maradéka 
+
+Rámborul, mint rózsaszín lepel. 
+
+
+
+Rémlik: ülök venyigetűznél, lent, 
+
+Kertek alján, őszi alkonyon, 
+
+Halk szüreti dal a hegyen átzeng, 
+
+Mellettem egy ősi billikom. 
+
+Duruzsuló zsarát meleg pírja 
+
+Két merengő, régi arcra száll: 
+
+Orczy Lőrinc a parazsat szítja, 
+
+S rámosolyog jó Vitéz Mihály. 
+
+
+
+Dicsérgetik új must sűrü mézét, 
+
+De még jobban az öreg bakart, 
+
+Jó Lőrinc úr gyönyörködve néz szét: 
+
+"" Megáldottad, Uram, a magyart !"" 
+
+Öreg kezeszára meg se rezzen 
+
+Emelintvén súlyos serlegét, 
+
+És szól: ""Áldomásra hadd feresztem 
+
+Öreg bajszom hűs őszi derét !"" 
+
+
+
+"" Áldd meg, Uram - ezt sóhajtja hosszan - 
+
+Barna vesszők kék gerezdeit, 
+
+E tájon, míg magyar serleg koccan, 
+
+Örök búnak magja vesszen itt ..."" 
+
+Vitéz Mihály koccint rá, s kupámat 
+
+Ráköszöntvén én is ővele, 
+
+De valami irigy lárma támad, 
+
+S foszlik álmom színes szövete. 
+
+
+
+Lenn az utcán, a rőt gázvilágon 
+
+Verekszik két tántorgó alak, 
+
+Rendőrgombok villogását látom, 
+
+Káromlástól rengnek a falak. 
+
+Öreg könyvem halkan összecsukva 
+
+Menekülök e látvány elől, 
+
+S kacag a szél a beteg, a puszta, 
+
+Feketélő, vén hegyek felől... 
+
+",20. század,este,öregeste ódivatu költők bordalait sorra olvasom agg betűk mint nemes vén szőlőtők húzódnak a sárga papiron lugasoknak fűszeres árnyéka fakó írás mögül rámlehel ősmámorok édes maradéka rámborul mint rózsaszín lepel rémlik ülök venyigetűznél lent kertek alján őszi alkonyon halk szüreti dal a hegyen átzeng mellettem egy ősi billikom duruzsuló zsarát meleg pírja két merengő régi arcra száll orczy lőrinc a parazsat szítja s rámosolyog jó vitéz mihály dicsérgetik új must sűrü mézét de még jobban az öreg bakart jó lőrinc úr gyönyörködve néz szét megáldottad uram a magyart öreg kezeszára meg se rezzen emelintvén súlyos serlegét és szól áldomásra hadd feresztem öreg bajszom hűs őszi derét áldd meg uram ezt sóhajtja hosszan barna vesszők kék gerezdeit e tájon míg magyar serleg koccan örök búnak magja vesszen itt vitéz mihály koccint rá s kupámat ráköszöntvén én is ővele de valami irigy lárma támad s foszlik álmom színes szövete lenn az utcán a rőt gázvilágon verekszik két tántorgó alak rendőrgombok villogását látom káromlástól rengnek a falak öreg könyvem halkan összecsukva menekülök e látvány elől s kacag a szél a beteg a puszta feketélő vén hegyek felől,este öregeste ódivatu költők bordalait sorra olvasom agg betűk mint nemes vén szőlőtők húzódnak a sárga papiron lugasoknak fűszeres árnyéka fakó írás mögül rámlehel ősmámorok édes maradéka rámborul mint rózsaszín lepel rémlik ülök venyigetűznél lent kertek alján őszi alkonyon halk szüreti dal a hegyen átzeng mellettem egy ősi billikom duruzsuló zsarát meleg pírja két merengő régi arcra száll orczy lőrinc a parazsat szítja s rámosolyog jó vitéz mihály dicsérgetik új must sűrü mézét de még jobban az öreg bakart jó lőrinc úr gyönyörködve néz szét megáldottad uram a magyart öreg kezeszára meg se rezzen emelintvén súlyos serlegét és szól áldomásra hadd feresztem öreg bajszom hűs őszi derét áldd meg uram ezt sóhajtja hosszan barna vesszők kék gerezdeit e tájon míg magyar serleg koccan örök búnak magja vesszen itt vitéz mihály koccint rá s kupámat ráköszöntvén én is ővele de valami irigy lárma támad s foszlik álmom színes szövete lenn az utcán a rőt gázvilágon verekszik két tántorgó alak rendőrgombok villogását látom káromlástól rengnek a falak öreg könyvem halkan összecsukva menekülök e látvány elől s kacag a szél a beteg a puszta feketélő vén hegyek felől,"['este', 'öregeste', 'ódivatu', 'költő', 'bordal', 'sor', 'olvas', 'agg', 'betű', 'mint', 'nemes', 'vén', 'szőlőtő', 'húzódik', 'a', 'sárga', 'papiron', 'lugas', 'fűszeres', 'árnyék', 'fakó', 'írás', 'mögül', 'rámlehel', 'ősmámor', 'édes', 'maradék', 'rámborul', 'mint', 'rózsaszín', 'lepel', 'rémlik', 'ül', 'venyigetűz', 'lent', 'kert', 'alj', 'őszi', 'alkony', 'halk', 'szüreti', 'dal', 'a', 'hegy', 'átzeng', 'mellette', 'egy', 'ősi', 'billikom', 'duruzsuló', 'zsar', 'meleg', 'pír', 'két', 'merengő', 'régi', 'arc', 'száll', 'orczy', 'lőrinc', 'a', 'parazs', 'szít', 's', 'rámosolyog', 'jó', 'vitéz', 'mihály', 'dicsérget', 'új', 'must', 'sűrü', 'méz', 'de', 'még', 'jól', 'az', 'öreg', 'bakar', 'jó', 'lőrinc', 'úr', 'gyönyörködve', 'néz', 'szét', 'megáldottad', 'úr', 'a', 'magyar', 'öreg', 'kezeszár', 'meg', 'se', 'rezzen', 'emelintvén', 'súlyos', 'serleg', 'és', 'szól', 'áldomás', 'hadd', 'feresztem', 'öreg', 'bajsz', 'hűs', 'őszi', 'der', 'áldd', 'meg', 'úr', 'ez', 'sóhajt', 'hosszú', 'barna', 'vessző', 'kék', 'gerezd', 'e', 'táj', 'míg', 'magyar', 'serleg', 'koccan', 'örök', 'bú', 'mag', 'vesz', 'itt', 'vitéz', 'mihály', 'koccin', 'ő', 's', 'kupa', 'ráköszöntvén', 'én', 'is', 'ővele', 'de', 'valami', 'irigy', 'lárma', 'támad', 's', 'foszlik', 'álom', 'színes', 'szövet', 'lenn', 'az', 'utca', 'a', 'rőt', 'gázvilág', 'verekszik', 'két', 'tántorgó', 'alak', 'rendőrgomb', 'villogás', 'lát', 'káromlás', 'reng', 'a', 'fal', 'öreg', 'könyv', 'halk', 'összecsukva', 'menekül', 'e', 'látvány', 'elől', 's', 'kacag', 'a', 'szél', 'a', 'beteg', 'a', 'puszta', 'feketélő', 'vén', 'hegy', 'felől']","[-0.02997019  0.1978963   0.3686807   0.23371133 -0.24490978 -0.5777893
+  0.16808201  0.93189406 -0.44049618 -0.08877198  0.04403837 -0.2603534
+  0.13850673  0.6052391   0.3121415  -0.220208    0.61868    -0.15112488
+ -0.5708735  -1.0623233   0.16563402  0.62252164  0.49616253 -0.44908714
+  0.0349206   0.17042159 -0.4137233  -0.01826127 -0.08134743  0.24848093
+  0.15496744 -0.24693707 -0.01405161 -0.2273976  -0.63086355  0.4062429
+  0.34232083 -0.28114322 -0.24710579 -0.78956866 -0.01573459 -0.29526526
+ -0.10595689  0.18399721  0.5523413  -0.24780078 -0.24979018 -0.21689709
+  0.09189745  0.3037064   0.16571903 -0.33636007 -0.15147582 -0.35940447
+ -0.2364543  -0.283368    0.16138427 -0.35305497 -0.6094196   0.22342649
+  0.18857783 -0.06284999  0.40412626  0.00685024 -0.3374453   0.60479885
+ -0.08622647  0.42033362 -1.0515168   0.52033055 -0.01872889  0.31093955
+  0.21071449 -0.3231769   0.7114545   0.12608804  0.51855433  0.03893945
+ -1.0434078   0.13958055 -0.52374005  0.0656288  -0.94443744  0.65406096
+ -0.1385266   0.269428    0.029749    0.30972207  0.31542248  0.0927605
+  0.4432352   0.15895166  0.07330117  0.25526172  1.3625715   0.53568006
+  0.20059922 -0.2586068  -0.05477462  0.02824042]",0.8857862

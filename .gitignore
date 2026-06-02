@@ -1,0 +1,59 @@
+# ───────────────────────────────────────────
+# Secrets & credentials — never commit these
+# ───────────────────────────────────────────
+google-services.json
+GoogleService-Info.plist
+*.plist
+creds/
+*.keystore
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+.env
+.env.*
+
+# ───────────────────────────────────────────
+# App — PoetaProjekt
+# ───────────────────────────────────────────
+PoetaProjekt/node_modules/
+PoetaProjekt/.expo/
+PoetaProjekt/dist/
+PoetaProjekt/web-build/
+PoetaProjekt/ios/
+PoetaProjekt/android/
+PoetaProjekt/npm-debug.*
+PoetaProjekt/*.orig.*
+PoetaProjekt/.metro-health-check*
+# Note: PoetaProjekt has its own git repo and .gitignore;
+# these entries guard the root repo if it ever tracks the app folder directly.
+
+# ───────────────────────────────────────────
+# Python pipeline — PoetPython
+# ───────────────────────────────────────────
+PoetPython/venv/
+PoetPython/__pycache__/
+PoetPython/**/__pycache__/
+PoetPython/**/*.pyc
+PoetPython/**/.ipynb_checkpoints/
+# Large data & model files
+PoetPython/data_pipeline/trained_model.model
+PoetPython/data_pipeline/tokenized_text
+PoetPython/data_pipeline/lemmatized_tokens
+PoetPython/data_pipeline/preprocessed_df.csv
+PoetPython/minden_vers_szoveggel.csv
+PoetPython/talalatok.tsv
+PoetPython/Korpusz/
+PoetPython/Korpusz_szazaddal/
+
+# ───────────────────────────────────────────
+# Tools & editors
+# ───────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+.claude/
+.idea/
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large data files (too big for git — use Git LFS or store externally)
+data_pipeline/trained_model.model
+data_pipeline/tokenized_text
+data_pipeline/lemmatized_tokens
+data_pipeline/preprocessed_df.csv
+minden_vers_szoveggel.csv
+talalatok.tsv
+Korpusz/
+Korpusz_szazaddal/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
